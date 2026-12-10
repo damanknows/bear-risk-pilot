@@ -1,0 +1,202 @@
+{
+  "ecosystem": "maven",
+  "repo": "apache/logging-log4j2",
+  "package": "org.apache.logging.log4j:log4j-core",
+  "syft": {
+    "sbom_path": "data/sboms/apache__logging-log4j2.cdx.json",
+    "total_components": 213,
+    "unique_purls": 168,
+    "missing_purl_count": 45,
+    "missing_purl_pct": 21.13,
+    "osv_raw_hits": 127,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 13,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "3.0.0-beta3",
+    "root_scorecard": 9,
+    "descendant_count": 14,
+    "scored_descendants": 10,
+    "unknown_scorecard_count": 4,
+    "unknown_scorecard_pct": 28.57,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 1,
+    "nodes": [
+      {
+        "system": "maven",
+        "name": "org.apache.logging.log4j:log4j-core",
+        "version": "3.0.0-beta3",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [
+          "GHSA-3pxv-7cmr-fjr4",
+          "GHSA-445c-vh5m-36rj",
+          "GHSA-6hg6-v5c8-fphq"
+        ],
+        "repo": "github.com/apache/logging-log4j2",
+        "repo_status": "ok",
+        "scorecard": 9
+      },
+      {
+        "system": "maven",
+        "name": "biz.aQute.bnd:biz.aQute.bnd.annotation",
+        "version": "7.0.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/bndtools/bnd",
+        "repo_status": "ok",
+        "scorecard": 5
+      },
+      {
+        "system": "maven",
+        "name": "com.github.spotbugs:spotbugs-annotations",
+        "version": "4.8.6",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/spotbugs/spotbugs",
+        "repo_status": "ok",
+        "scorecard": 5.1
+      },
+      {
+        "system": "maven",
+        "name": "com.google.code.findbugs:jsr305",
+        "version": "3.0.2",
+        "relation": "INDIRECT",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "maven",
+        "name": "com.google.errorprone:error_prone_annotations",
+        "version": "2.32.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/error-prone",
+        "repo_status": "ok",
+        "scorecard": 7.1
+      },
+      {
+        "system": "maven",
+        "name": "org.apache.logging.log4j:log4j-api",
+        "version": "2.24.1",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [
+          "GHSA-qv9r-c865-cp47"
+        ],
+        "repo": "github.com/apache/logging-log4j2",
+        "repo_status": "ok",
+        "scorecard": 9
+      },
+      {
+        "system": "maven",
+        "name": "org.apache.logging.log4j:log4j-kit",
+        "version": "3.0.0-beta3",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/apache/logging-log4j2",
+        "repo_status": "ok",
+        "scorecard": 9
+      },
+      {
+        "system": "maven",
+        "name": "org.apache.logging.log4j:log4j-plugins",
+        "version": "3.0.0-beta3",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/apache/logging-log4j2",
+        "repo_status": "ok",
+        "scorecard": 9
+      },
+      {
+        "system": "maven",
+        "name": "org.jspecify:jspecify",
+        "version": "1.0.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/jspecify/jspecify",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:org.osgi.annotation.bundle",
+        "version": "2.0.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/osgi/osgi",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:org.osgi.annotation.versioning",
+        "version": "1.1.2",
+        "relation": "INDIRECT",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/osgi/osgi",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:org.osgi.framework",
+        "version": "1.10.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:org.osgi.resource",
+        "version": "1.0.1",
+        "relation": "INDIRECT",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:org.osgi.service.serviceloader",
+        "version": "1.0.0",
+        "relation": "INDIRECT",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "maven",
+        "name": "org.osgi:osgi.annotation",
+        "version": "8.1.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/osgi/osgi",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "ecosystem": "pypi",
+  "repo": "psf/requests",
+  "package": "requests",
+  "syft": {
+    "sbom_path": "data/sboms/psf__requests.cdx.json",
+    "total_components": 31,
+    "unique_purls": 14,
+    "missing_purl_count": 9,
+    "missing_purl_pct": 29.03,
+    "osv_raw_hits": 0,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 0,
+    "binary_flag_raw": false,
+    "binary_flag_third_party_only": false
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "2.34.2",
+    "root_scorecard": 8.2,
+    "descendant_count": 4,
+    "scored_descendants": 3,
+    "unknown_scorecard_count": 1,
+    "unknown_scorecard_pct": 25.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "pypi",
+        "name": "requests",
+        "version": "2.34.2",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/psf/requests",
+        "repo_status": "ok",
+        "scorecard": 8.2
+      },
+      {
+        "system": "pypi",
+        "name": "certifi",
+        "version": "2026.11.20",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/certifi/python-certifi",
+        "repo_status": "ok",
+        "scorecard": 6.3
+      },
+      {
+        "system": "pypi",
+        "name": "charset-normalizer",
+        "version": "3.5.3",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/jawah/charset_normalizer",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "pypi",
+        "name": "idna",
+        "version": "3.21.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/kjd/idna",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "pypi",
+        "name": "urllib3",
+        "version": "2.8.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/urllib3/urllib3",
+        "repo_status": "ok",
+        "scorecard": 8.6
+      }
+    ]
+  }
+}

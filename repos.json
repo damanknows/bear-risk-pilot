@@ -1,0 +1,21 @@
+[
+  {"ecosystem": "go",    "repo": "ossf/scorecard",              "package": "github.com/ossf/scorecard/v5"},
+  {"ecosystem": "go",    "repo": "sigstore/cosign",             "package": "github.com/sigstore/cosign/v2"},
+  {"ecosystem": "go",    "repo": "anchore/syft",                "package": "github.com/anchore/syft"},
+  {"ecosystem": "go",    "repo": "prometheus/client_golang",    "package": "github.com/prometheus/client_golang"},
+
+  {"ecosystem": "pypi",  "repo": "psf/requests",                "package": "requests"},
+  {"ecosystem": "pypi",  "repo": "fastapi/fastapi",             "package": "fastapi"},
+  {"ecosystem": "pypi",  "repo": "pallets/flask",               "package": "flask"},
+  {"ecosystem": "pypi",  "repo": "pyca/cryptography",           "package": "cryptography"},
+
+  {"ecosystem": "npm",   "repo": "expressjs/express",           "package": "express"},
+  {"ecosystem": "npm",   "repo": "axios/axios",                 "package": "axios"},
+  {"ecosystem": "npm",   "repo": "lodash/lodash",               "package": "lodash"},
+  {"ecosystem": "npm",   "repo": "colinhacks/zod",              "package": "zod"},
+
+  {"ecosystem": "maven", "repo": "FasterXML/jackson-databind",  "package": "com.fasterxml.jackson.core:jackson-databind"},
+  {"ecosystem": "maven", "repo": "google/guava",                "package": "com.google.guava:guava"},
+  {"ecosystem": "maven", "repo": "apache/logging-log4j2",       "package": "org.apache.logging.log4j:log4j-core"},
+  {"ecosystem": "maven", "repo": "junit-team/junit5",           "package": "org.junit.jupiter:junit-jupiter-api"}
+]

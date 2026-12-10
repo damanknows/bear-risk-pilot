@@ -1,0 +1,42 @@
+{
+  "ecosystem": "npm",
+  "repo": "lodash/lodash",
+  "package": "lodash",
+  "syft": {
+    "sbom_path": "data/sboms/lodash__lodash.cdx.json",
+    "total_components": 28,
+    "unique_purls": 10,
+    "missing_purl_count": 8,
+    "missing_purl_pct": 28.57,
+    "osv_raw_hits": 0,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 0,
+    "binary_flag_raw": false,
+    "binary_flag_third_party_only": false
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "4.18.1",
+    "root_scorecard": 7.5,
+    "descendant_count": 0,
+    "scored_descendants": 0,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "npm",
+        "name": "lodash",
+        "version": "4.18.1",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/lodash/lodash",
+        "repo_status": "ok",
+        "scorecard": 7.5
+      }
+    ]
+  }
+}

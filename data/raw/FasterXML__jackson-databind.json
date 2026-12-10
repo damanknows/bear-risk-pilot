@@ -1,0 +1,64 @@
+{
+  "ecosystem": "maven",
+  "repo": "FasterXML/jackson-databind",
+  "package": "com.fasterxml.jackson.core:jackson-databind",
+  "syft": {
+    "sbom_path": "data/sboms/FasterXML__jackson-databind.cdx.json",
+    "total_components": 46,
+    "unique_purls": 22,
+    "missing_purl_count": 14,
+    "missing_purl_pct": 30.43,
+    "osv_raw_hits": 7,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 2,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "2.23.0",
+    "root_scorecard": 7.8,
+    "descendant_count": 2,
+    "scored_descendants": 2,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "maven",
+        "name": "com.fasterxml.jackson.core:jackson-databind",
+        "version": "2.23.0",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/fasterxml/jackson-databind",
+        "repo_status": "ok",
+        "scorecard": 7.8
+      },
+      {
+        "system": "maven",
+        "name": "com.fasterxml.jackson.core:jackson-annotations",
+        "version": "2.23",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/fasterxml/jackson-annotations",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "maven",
+        "name": "com.fasterxml.jackson.core:jackson-core",
+        "version": "2.23.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/fasterxml/jackson-core",
+        "repo_status": "ok",
+        "scorecard": 6.4
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Cloned repos, full SBOMs, and API cache (re-creatable; kept out of git)
+data/repos/
+data/sboms/
+data/api_cache.json
+
+# Local GUAC binary, blobstore, DB state, and staged ingest samples
+guac/guaccollect
+guac/blobstore/
+guac/postgres-data/
+guac/ingest_sample/

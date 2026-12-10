@@ -1,0 +1,5299 @@
+{
+    "data": {
+        "packages": [
+            {
+                "type": "guac",
+                "namespaces": [
+                    {
+                        "namespace": "files/.github/workflows",
+                        "names": [
+                            {
+                                "name": "deploy-docs.yml"
+                            },
+                            {
+                                "name": "create-draft-release.yml"
+                            },
+                            {
+                                "name": "zizmor.yml"
+                            },
+                            {
+                                "name": "test.yml"
+                            },
+                            {
+                                "name": "coverage-status.yml"
+                            },
+                            {
+                                "name": "verify.yml"
+                            },
+                            {
+                                "name": "trigger_dep_builds_v3.yml"
+                            },
+                            {
+                                "name": "codeql-analysis.yml"
+                            },
+                            {
+                                "name": "coverage-comment.yml"
+                            },
+                            {
+                                "name": "prepare-release.yml"
+                            },
+                            {
+                                "name": "add-to-project.yml"
+                            },
+                            {
+                                "name": "publish.yml"
+                            },
+                            {
+                                "name": "scdiff.yml"
+                            },
+                            {
+                                "name": "trigger_dep_builds_v2.yml"
+                            },
+                            {
+                                "name": "translate.yml"
+                            },
+                            {
+                                "name": "security-insights.yml"
+                            },
+                            {
+                                "name": "depsreview.yml"
+                            },
+                            {
+                                "name": "gitlab.yml"
+                            },
+                            {
+                                "name": "cifuzz.yml"
+                            },
+                            {
+                                "name": "bump-pre-commit-hooks.yml"
+                            },
+                            {
+                                "name": "test-redistribute.yml"
+                            },
+                            {
+                                "name": "build-docs.yml"
+                            },
+                            {
+                                "name": "publishimage.yml"
+                            },
+                            {
+                                "name": "sponsors.yml"
+                            },
+                            {
+                                "name": "links.yml"
+                            },
+                            {
+                                "name": "docker.yml"
+                            },
+                            {
+                                "name": "guard-dependencies.yml"
+                            },
+                            {
+                                "name": "lint.yml"
+                            },
+                            {
+                                "name": "osps-baseline-publish.yml"
+                            },
+                            {
+                                "name": "goreleaser.yaml"
+                            },
+                            {
+                                "name": "topic-repos.yml"
+                            },
+                            {
+                                "name": "detect-conflicts.yml"
+                            },
+                            {
+                                "name": "pre-commit.yml"
+                            },
+                            {
+                                "name": "osps-baseline.yml"
+                            },
+                            {
+                                "name": "dep_build_v3.yml"
+                            },
+                            {
+                                "name": "issue-manager.yml"
+                            },
+                            {
+                                "name": "stale.yml"
+                            },
+                            {
+                                "name": "scorecard-analysis.yml"
+                            },
+                            {
+                                "name": "integration.yml"
+                            },
+                            {
+                                "name": "main.yml"
+                            },
+                            {
+                                "name": "dep_build_v2.yml"
+                            },
+                            {
+                                "name": "cla-nudge.yml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "pkg/./.github/workflows",
+                        "names": [
+                            {
+                                "name": "trigger_dep_builds_v2.yml"
+                            },
+                            {
+                                "name": "trigger_dep_builds_v3.yml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files",
+                        "names": [
+                            {
+                                "name": "pom.xml"
+                            },
+                            {
+                                "name": "uv.lock"
+                            },
+                            {
+                                "name": "go.mod"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files/checks/testdata/.github/workflows",
+                        "names": [
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-script-injection-wildcard.yml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-release-semantic-release-pnpm.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-release-mvn-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-checkout.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-elixir.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-secevent-known-actions.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-pypi-failing.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-run-write-codeql-comment.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-no-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-docker-push.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-run-codeql-write.yaml"
+                            },
+                            {
+                                "name": "github-hadolint-workflow.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-trusted-checkout.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-ko-build.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-release-semantic-release-yarn.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-nuget.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-safe-trigger.yml"
+                            },
+                            {
+                                "name": "airflow-codeql-workflow.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-packages-writes.yaml"
+                            },
+                            {
+                                "name": "github-workflow-sast-codeql.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-ko-imjasonh.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-npm.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-semantic-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-maven.yaml"
+                            },
+                            {
+                                "name": "spicedb-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-gh-pages.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-inline-script-injection.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-sbt-ci-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-cargo.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-run-package-workflow-write.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-default-checkout.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-docker-action.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-maven-multi-line.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-checkout-workflow_run.yml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-release-semantic-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-sast-no-codeql.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-multiple-script-injection.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-pypi.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-gradle.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-npm-github.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-go.yaml"
+                            },
+                            {
+                                "name": "github-workflow-dangerous-pattern-untrusted-script-injection.yml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-python-semantic-release.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-gem.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-run-no-codeql-write.yaml"
+                            },
+                            {
+                                "name": "github-workflow-packaging-pypi-minimal.yaml"
+                            },
+                            {
+                                "name": "github-workflow-permissions-contents-writes-release.yaml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "pkg/docker://rhysd",
+                        "names": [
+                            {
+                                "name": "actionlint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files/checks/testdata/binaryartifacts/executables",
+                        "names": [
+                            {
+                                "name": "darwin-arm64-bt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cdx/home/daman/bear-risk-pilot/data/repos",
+                        "names": [
+                            {
+                                "name": "FasterXML__jackson-databind"
+                            },
+                            {
+                                "name": "fastapi__fastapi"
+                            },
+                            {
+                                "name": "ossf__scorecard"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files/checks/raw/testdata/.github/workflows",
+                        "names": [
+                            {
+                                "name": "workflow-local-action.yaml"
+                            },
+                            {
+                                "name": "github-workflow-snyk.yaml"
+                            },
+                            {
+                                "name": "workflow-anchor.yaml"
+                            },
+                            {
+                                "name": "github-workflow-unknown-os.yaml"
+                            },
+                            {
+                                "name": "workflow-pinned.yaml"
+                            },
+                            {
+                                "name": "workflow-not-pinned.yaml"
+                            },
+                            {
+                                "name": "github-workflow-multiple-unpinned-uses.yaml"
+                            },
+                            {
+                                "name": "github-workflow-wget-across-steps.yaml"
+                            },
+                            {
+                                "name": "workflow-mix-pinned-and-non-pinned-non-github.yaml"
+                            },
+                            {
+                                "name": "github-qodana-workflow.yaml"
+                            },
+                            {
+                                "name": "workflow-mix-github-and-non-github-pinned.yaml"
+                            },
+                            {
+                                "name": "github-workflow-curl-no-default.yaml"
+                            },
+                            {
+                                "name": "github-workflow-job-uses.yaml"
+                            },
+                            {
+                                "name": "workflow-non-github-pinned.yaml"
+                            },
+                            {
+                                "name": "workflow-mix-pinned-and-non-pinned-github.yaml"
+                            },
+                            {
+                                "name": "airflows-codeql.yaml"
+                            },
+                            {
+                                "name": "github-hadolint-workflow.yaml"
+                            },
+                            {
+                                "name": "workflow-mix-github-and-non-github-not-pinned.yaml"
+                            },
+                            {
+                                "name": "github-workflow-curl-default.yaml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files/tools",
+                        "names": [
+                            {
+                                "name": "go.mod"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "files/checks/testdata/binaryartifacts/jars",
+                        "names": [
+                            {
+                                "name": "aws-java-sdk-core-1.11.571.jar"
+                            },
+                            {
+                                "name": "gradle-wrapper.jar"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "pkg/./myaction",
+                        "names": [
+                            {
+                                "name": "file2"
+                            },
+                            {
+                                "name": "file"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "maven",
+                "namespaces": [
+                    {
+                        "namespace": "tools.jackson.core",
+                        "names": [
+                            {
+                                "name": "jackson-core"
+                            },
+                            {
+                                "name": "jackson-databind"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "org.junit.jupiter",
+                        "names": [
+                            {
+                                "name": "junit-jupiter-api"
+                            },
+                            {
+                                "name": "junit-jupiter"
+                            },
+                            {
+                                "name": "junit-jupiter-params"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "com.google.guava",
+                        "names": [
+                            {
+                                "name": "guava-testlib"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "org.mockito",
+                        "names": [
+                            {
+                                "name": "mockito-core"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "",
+                        "names": [
+                            {
+                                "name": "junit:junit"
+                            },
+                            {
+                                "name": "com.google.errorprone:error_prone_annotations"
+                            },
+                            {
+                                "name": "org.hamcrest:hamcrest-core"
+                            },
+                            {
+                                "name": "net.bytebuddy:byte-buddy"
+                            },
+                            {
+                                "name": "software.amazon.ion:ion-java"
+                            },
+                            {
+                                "name": "com.fasterxml.jackson.core:jackson-annotations"
+                            },
+                            {
+                                "name": "com.fasterxml.jackson.core:jackson-core"
+                            },
+                            {
+                                "name": "com.google.guava:failureaccess"
+                            },
+                            {
+                                "name": "org.checkerframework:checker-qual"
+                            },
+                            {
+                                "name": "com.google.guava:listenablefuture"
+                            },
+                            {
+                                "name": "com.google.guava:guava"
+                            },
+                            {
+                                "name": "com.google.j2objc:j2objc-annotations"
+                            },
+                            {
+                                "name": "net.java.dev.jna:jna"
+                            },
+                            {
+                                "name": "commons-codec:commons-codec"
+                            },
+                            {
+                                "name": "joda-time:joda-time"
+                            },
+                            {
+                                "name": "com.google.code.findbugs:jsr305"
+                            },
+                            {
+                                "name": "net.bytebuddy:byte-buddy-agent"
+                            },
+                            {
+                                "name": "com.google.code.findbugs:findbugs-annotations"
+                            },
+                            {
+                                "name": "net.java.dev.jna:jna-platform"
+                            },
+                            {
+                                "name": "org.apache.httpcomponents:httpcore"
+                            },
+                            {
+                                "name": "com.fasterxml.jackson.core:jackson-databind"
+                            },
+                            {
+                                "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor"
+                            },
+                            {
+                                "name": "commons-logging:commons-logging"
+                            },
+                            {
+                                "name": "org.objenesis:objenesis"
+                            },
+                            {
+                                "name": "org.apache.httpcomponents:httpclient"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "com.amazonaws",
+                        "names": [
+                            {
+                                "name": "aws-java-sdk-core"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "org.assertj",
+                        "names": [
+                            {
+                                "name": "assertj-core"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "com.fasterxml.jackson.core",
+                        "names": [
+                            {
+                                "name": "jackson-annotations"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gradle-wrapper",
+                        "names": [
+                            {
+                                "name": "gradle-wrapper"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "github",
+                "namespaces": [
+                    {
+                        "namespace": "google",
+                        "names": [
+                            {
+                                "name": "oss-fuzz"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "goreleaser",
+                        "names": [
+                            {
+                                "name": "goreleaser-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "olafurpg",
+                        "names": [
+                            {
+                                "name": "setup-scala"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "peaceiris",
+                        "names": [
+                            {
+                                "name": "actions-gh-pages"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "ko-build",
+                        "names": [
+                            {
+                                "name": "setup-ko"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "completely",
+                        "names": [
+                            {
+                                "name": "fakeaction"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "actions",
+                        "names": [
+                            {
+                                "name": "setup-node"
+                            },
+                            {
+                                "name": "setup-go"
+                            },
+                            {
+                                "name": "stale"
+                            },
+                            {
+                                "name": "dependency-review-action"
+                            },
+                            {
+                                "name": "checkout"
+                            },
+                            {
+                                "name": "upload-artifact"
+                            },
+                            {
+                                "name": "setup-java"
+                            },
+                            {
+                                "name": "cache"
+                            },
+                            {
+                                "name": "download-artifact"
+                            },
+                            {
+                                "name": "add-to-project"
+                            },
+                            {
+                                "name": "github-script"
+                            },
+                            {
+                                "name": "setup-python"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "codecov",
+                        "names": [
+                            {
+                                "name": "codecov-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "slackapi",
+                        "names": [
+                            {
+                                "name": "slack-github-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "haskell-actions",
+                        "names": [
+                            {
+                                "name": "hlint-scan"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "nick-invision",
+                        "names": [
+                            {
+                                "name": "retry"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "ossf",
+                        "names": [
+                            {
+                                "name": "scorecard-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "acme",
+                        "names": [
+                            {
+                                "name": "codeql-action"
+                            },
+                            {
+                                "name": "checkout"
+                            },
+                            {
+                                "name": "something"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "nowsprinting",
+                        "names": [
+                            {
+                                "name": "check-version-format-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "slsa-framework",
+                        "names": [
+                            {
+                                "name": "slsa-verifier"
+                            },
+                            {
+                                "name": "slsa-github-generator"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "mxschmitt",
+                        "names": [
+                            {
+                                "name": "action-tmate"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "pre-commit-ci",
+                        "names": [
+                            {
+                                "name": "lite-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "golangci",
+                        "names": [
+                            {
+                                "name": "golangci-lint-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "snyk",
+                        "names": [
+                            {
+                                "name": "actions"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "re-actors",
+                        "names": [
+                            {
+                                "name": "alls-green"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "relekang",
+                        "names": [
+                            {
+                                "name": "python-semantic-release"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "hadolint",
+                        "names": [
+                            {
+                                "name": "hadolint-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "fakerepo",
+                        "names": [
+                            {
+                                "name": "comment-on-pr"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "sigstore",
+                        "names": [
+                            {
+                                "name": "cosign-installer"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "jetbrains",
+                        "names": [
+                            {
+                                "name": "qodana-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "step-security",
+                        "names": [
+                            {
+                                "name": "harden-runner"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "pypa",
+                        "names": [
+                            {
+                                "name": "gh-action-pypi-publish"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github",
+                        "names": [
+                            {
+                                "name": "codeql-action"
+                            },
+                            {
+                                "name": "some-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "dorny",
+                        "names": [
+                            {
+                                "name": "paths-filter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "authzed",
+                        "names": [
+                            {
+                                "name": "actions"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "erlef",
+                        "names": [
+                            {
+                                "name": "setup-elixir"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "imjasonh",
+                        "names": [
+                            {
+                                "name": "setup-ko"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "fasterxml",
+                        "names": [
+                            {
+                                "name": "jackson"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "tiangolo",
+                        "names": [
+                            {
+                                "name": "artifact-viewer"
+                            },
+                            {
+                                "name": "pr-push"
+                            },
+                            {
+                                "name": "pr-submit"
+                            },
+                            {
+                                "name": "issue-manager"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "codspeedhq",
+                        "names": [
+                            {
+                                "name": "action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "eps1lon",
+                        "names": [
+                            {
+                                "name": "actions-label-merge-conflict"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cloudflare",
+                        "names": [
+                            {
+                                "name": "wrangler-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "zizmorcore",
+                        "names": [
+                            {
+                                "name": "zizmor-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "astral-sh",
+                        "names": [
+                            {
+                                "name": "setup-uv"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "revanite-io",
+                        "names": [
+                            {
+                                "name": "pvtr-publish-results"
+                            },
+                            {
+                                "name": "osps-baseline-action"
+                            },
+                            {
+                                "name": "security-insights-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "peter-evans",
+                        "names": [
+                            {
+                                "name": "repository-dispatch"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "dawidd6",
+                        "names": [
+                            {
+                                "name": "action-download-artifact"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "docker",
+                        "names": [
+                            {
+                                "name": "setup-qemu-action"
+                            },
+                            {
+                                "name": "build-push-action"
+                            },
+                            {
+                                "name": "setup-buildx-action"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "lycheeverse",
+                        "names": [
+                            {
+                                "name": "lychee-action"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "pypi",
+                "namespaces": [
+                    {
+                        "namespace": "",
+                        "names": [
+                            {
+                                "name": "idna"
+                            },
+                            {
+                                "name": "pyyaml"
+                            },
+                            {
+                                "name": "python-multipart"
+                            },
+                            {
+                                "name": "iniconfig"
+                            },
+                            {
+                                "name": "gitdb"
+                            },
+                            {
+                                "name": "text-unidecode"
+                            },
+                            {
+                                "name": "websockets"
+                            },
+                            {
+                                "name": "prek"
+                            },
+                            {
+                                "name": "opentelemetry-api"
+                            },
+                            {
+                                "name": "dirty-equals"
+                            },
+                            {
+                                "name": "mkdocs-get-deps"
+                            },
+                            {
+                                "name": "pluggy"
+                            },
+                            {
+                                "name": "rcslice"
+                            },
+                            {
+                                "name": "pytest-sugar"
+                            },
+                            {
+                                "name": "pydantic-ai-slim"
+                            },
+                            {
+                                "name": "pytest-xdist"
+                            },
+                            {
+                                "name": "opentelemetry-instrumentation"
+                            },
+                            {
+                                "name": "tiktoken"
+                            },
+                            {
+                                "name": "opentelemetry-semantic-conventions"
+                            },
+                            {
+                                "name": "httpx2-jsfetch"
+                            },
+                            {
+                                "name": "deepmerge"
+                            },
+                            {
+                                "name": "mkdocstrings-python"
+                            },
+                            {
+                                "name": "opentelemetry-sdk"
+                            },
+                            {
+                                "name": "a2wsgi"
+                            },
+                            {
+                                "name": "smmap"
+                            },
+                            {
+                                "name": "pydantic-core"
+                            },
+                            {
+                                "name": "sortedcontainers"
+                            },
+                            {
+                                "name": "tinycss2"
+                            },
+                            {
+                                "name": "cssselect2"
+                            },
+                            {
+                                "name": "cairosvg"
+                            },
+                            {
+                                "name": "asgiref"
+                            },
+                            {
+                                "name": "librt"
+                            },
+                            {
+                                "name": "logfire"
+                            },
+                            {
+                                "name": "pytest-cov"
+                            },
+                            {
+                                "name": "uvloop"
+                            },
+                            {
+                                "name": "pygments"
+                            },
+                            {
+                                "name": "attrs"
+                            },
+                            {
+                                "name": "coverage"
+                            },
+                            {
+                                "name": "tomli"
+                            },
+                            {
+                                "name": "colorama"
+                            },
+                            {
+                                "name": "logfire-sdk"
+                            },
+                            {
+                                "name": "pydantic-graph"
+                            },
+                            {
+                                "name": "httpcore2"
+                            },
+                            {
+                                "name": "sqlalchemy"
+                            },
+                            {
+                                "name": "platformdirs"
+                            },
+                            {
+                                "name": "cross-web"
+                            },
+                            {
+                                "name": "shellingham"
+                            },
+                            {
+                                "name": "pydantic"
+                            },
+                            {
+                                "name": "markdown-it-py"
+                            },
+                            {
+                                "name": "protobuf"
+                            },
+                            {
+                                "name": "requests"
+                            },
+                            {
+                                "name": "itsdangerous"
+                            },
+                            {
+                                "name": "gitpython"
+                            },
+                            {
+                                "name": "pydantic-settings"
+                            },
+                            {
+                                "name": "starlette"
+                            },
+                            {
+                                "name": "cryptography"
+                            },
+                            {
+                                "name": "fastapi-cli"
+                            },
+                            {
+                                "name": "python-slugify"
+                            },
+                            {
+                                "name": "graphql-core"
+                            },
+                            {
+                                "name": "griffelib"
+                            },
+                            {
+                                "name": "webencodings"
+                            },
+                            {
+                                "name": "griffe-warnings-deprecated"
+                            },
+                            {
+                                "name": "watchdog"
+                            },
+                            {
+                                "name": "mkdocs"
+                            },
+                            {
+                                "name": "opentelemetry-exporter-otlp-proto-common"
+                            },
+                            {
+                                "name": "opentelemetry-exporter-otlp-common"
+                            },
+                            {
+                                "name": "charset-normalizer"
+                            },
+                            {
+                                "name": "executing"
+                            },
+                            {
+                                "name": "pytest"
+                            },
+                            {
+                                "name": "fastapi-cloud-cli"
+                            },
+                            {
+                                "name": "pycparser"
+                            },
+                            {
+                                "name": "sentry-sdk"
+                            },
+                            {
+                                "name": "annotated-types"
+                            },
+                            {
+                                "name": "asttokens"
+                            },
+                            {
+                                "name": "tzdata"
+                            },
+                            {
+                                "name": "mypy-extensions"
+                            },
+                            {
+                                "name": "greenlet"
+                            },
+                            {
+                                "name": "defusedxml"
+                            },
+                            {
+                                "name": "googleapis-common-protos"
+                            },
+                            {
+                                "name": "python-dateutil"
+                            },
+                            {
+                                "name": "ty"
+                            },
+                            {
+                                "name": "email-validator"
+                            },
+                            {
+                                "name": "pygithub"
+                            },
+                            {
+                                "name": "blinker"
+                            },
+                            {
+                                "name": "opentelemetry-exporter-otlp-proto-http"
+                            },
+                            {
+                                "name": "griffe-typingdoc"
+                            },
+                            {
+                                "name": "openai"
+                            },
+                            {
+                                "name": "fastar"
+                            },
+                            {
+                                "name": "httpx"
+                            },
+                            {
+                                "name": "rich"
+                            },
+                            {
+                                "name": "pytest-codspeed"
+                            },
+                            {
+                                "name": "werkzeug"
+                            },
+                            {
+                                "name": "jinja2"
+                            },
+                            {
+                                "name": "click"
+                            },
+                            {
+                                "name": "mdx-include"
+                            },
+                            {
+                                "name": "opentelemetry-exporter-http-transport"
+                            },
+                            {
+                                "name": "pyjwt"
+                            },
+                            {
+                                "name": "regex"
+                            },
+                            {
+                                "name": "logfire-api"
+                            },
+                            {
+                                "name": "watchfiles"
+                            },
+                            {
+                                "name": "pymdown-extensions"
+                            },
+                            {
+                                "name": "ruff"
+                            },
+                            {
+                                "name": "pillow"
+                            },
+                            {
+                                "name": "markupsafe"
+                            },
+                            {
+                                "name": "jiter"
+                            },
+                            {
+                                "name": "opentelemetry-util-http"
+                            },
+                            {
+                                "name": "sqlmodel"
+                            },
+                            {
+                                "name": "uvicorn"
+                            },
+                            {
+                                "name": "opentelemetry-instrumentation-fastapi"
+                            },
+                            {
+                                "name": "pytokens"
+                            },
+                            {
+                                "name": "python-dotenv"
+                            },
+                            {
+                                "name": "rich-toolkit"
+                            },
+                            {
+                                "name": "markdown-include-variants"
+                            },
+                            {
+                                "name": "argon2-cffi-bindings"
+                            },
+                            {
+                                "name": "trio"
+                            },
+                            {
+                                "name": "sniffio"
+                            },
+                            {
+                                "name": "rignore"
+                            },
+                            {
+                                "name": "pynacl"
+                            },
+                            {
+                                "name": "truststore"
+                            },
+                            {
+                                "name": "cffi"
+                            },
+                            {
+                                "name": "execnet"
+                            },
+                            {
+                                "name": "pydantic-extra-types"
+                            },
+                            {
+                                "name": "ghp-import"
+                            },
+                            {
+                                "name": "black"
+                            },
+                            {
+                                "name": "opentelemetry-instrumentation-asgi"
+                            },
+                            {
+                                "name": "zizmor"
+                            },
+                            {
+                                "name": "markdown"
+                            },
+                            {
+                                "name": "logfire-cli"
+                            },
+                            {
+                                "name": "jieba"
+                            },
+                            {
+                                "name": "dnspython"
+                            },
+                            {
+                                "name": "mdurl"
+                            },
+                            {
+                                "name": "pathspec"
+                            },
+                            {
+                                "name": "packaging"
+                            },
+                            {
+                                "name": "six"
+                            },
+                            {
+                                "name": "pytest-timeout"
+                            },
+                            {
+                                "name": "h11"
+                            },
+                            {
+                                "name": "cyclic"
+                            },
+                            {
+                                "name": "mkdocstrings"
+                            },
+                            {
+                                "name": "termcolor"
+                            },
+                            {
+                                "name": "zensical"
+                            },
+                            {
+                                "name": "httpcore"
+                            },
+                            {
+                                "name": "opentelemetry-proto"
+                            },
+                            {
+                                "name": "ast-serialize"
+                            },
+                            {
+                                "name": "fastapi"
+                            },
+                            {
+                                "name": "mergedeep"
+                            },
+                            {
+                                "name": "mkdocs-autorefs"
+                            },
+                            {
+                                "name": "certifi"
+                            },
+                            {
+                                "name": "cairocffi"
+                            },
+                            {
+                                "name": "mypy"
+                            },
+                            {
+                                "name": "inline-snapshot"
+                            },
+                            {
+                                "name": "typer"
+                            },
+                            {
+                                "name": "pyyaml-env-tag"
+                            },
+                            {
+                                "name": "httpx2"
+                            },
+                            {
+                                "name": "pwdlib"
+                            },
+                            {
+                                "name": "typing-inspection"
+                            },
+                            {
+                                "name": "psutil"
+                            },
+                            {
+                                "name": "anyio"
+                            },
+                            {
+                                "name": "typing-extensions"
+                            },
+                            {
+                                "name": "playwright"
+                            },
+                            {
+                                "name": "outcome"
+                            },
+                            {
+                                "name": "argon2-cffi"
+                            },
+                            {
+                                "name": "annotated-doc"
+                            },
+                            {
+                                "name": "genai-prices"
+                            },
+                            {
+                                "name": "wrapt"
+                            },
+                            {
+                                "name": "strawberry-graphql"
+                            },
+                            {
+                                "name": "urllib3"
+                            },
+                            {
+                                "name": "httptools"
+                            },
+                            {
+                                "name": "flask"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "golang",
+                "namespaces": [
+                    {
+                        "namespace": "github.com/maratori",
+                        "names": [
+                            {
+                                "name": "testableexamples"
+                            },
+                            {
+                                "name": "testpackage"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pkg",
+                        "names": [
+                            {
+                                "name": "xattr"
+                            },
+                            {
+                                "name": "browser"
+                            },
+                            {
+                                "name": "errors"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/go-autorest",
+                        "names": [
+                            {
+                                "name": "autorest"
+                            },
+                            {
+                                "name": "logger"
+                            },
+                            {
+                                "name": "tracing"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bluesky-social",
+                        "names": [
+                            {
+                                "name": "indigo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/jgautheron",
+                        "names": [
+                            {
+                                "name": "goconst"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alexkohler/nakedret",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/breml",
+                        "names": [
+                            {
+                                "name": "bidichk"
+                            },
+                            {
+                                "name": "errchkjson"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/xhit/go-str2duration",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "golang.org/x/exp",
+                        "names": [
+                            {
+                                "name": "typeparams"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.yaml.in/yaml",
+                        "names": [
+                            {
+                                "name": "v3"
+                            },
+                            {
+                                "name": "v4"
+                            },
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gopkg.in",
+                        "names": [
+                            {
+                                "name": "yaml.v3"
+                            },
+                            {
+                                "name": "ini.v1"
+                            },
+                            {
+                                "name": "mail.v2"
+                            },
+                            {
+                                "name": "warnings.v0"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/klauspost/cpuid",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/davidmz",
+                        "names": [
+                            {
+                                "name": "go-pageant"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/spdx",
+                        "names": [
+                            {
+                                "name": "gordf"
+                            },
+                            {
+                                "name": "tools-golang"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ashanbrown/makezero",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/azure-sdk-for-go/sdk/security/keyvault",
+                        "names": [
+                            {
+                                "name": "internal"
+                            },
+                            {
+                                "name": "azkeys"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/davecgh",
+                        "names": [
+                            {
+                                "name": "go-spew"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ettle",
+                        "names": [
+                            {
+                                "name": "strcase"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bradleyfalzon/ghinstallation",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/caarlos0/env",
+                        "names": [
+                            {
+                                "name": "v11"
+                            },
+                            {
+                                "name": "v6"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "al.essio.dev/pkg",
+                        "names": [
+                            {
+                                "name": "shellescape"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cloud.google.com/go/auth",
+                        "names": [
+                            {
+                                "name": "oauth2adapt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/carlmjohnson",
+                        "names": [
+                            {
+                                "name": "versioninfo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/jjti",
+                        "names": [
+                            {
+                                "name": "go-spancheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/charmbracelet/x/exp",
+                        "names": [
+                            {
+                                "name": "charmtone"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ayoubfaouzi",
+                        "names": [
+                            {
+                                "name": "pkcs7"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/stbenjam",
+                        "names": [
+                            {
+                                "name": "no-sprintf-host-port"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/xen0n",
+                        "names": [
+                            {
+                                "name": "gosmopolitan"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/klauspost",
+                        "names": [
+                            {
+                                "name": "compress"
+                            },
+                            {
+                                "name": "pgzip"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/hashicorp/golang-lru",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tomnomnom",
+                        "names": [
+                            {
+                                "name": "linkheader"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/diskfs",
+                        "names": [
+                            {
+                                "name": "go-diskfs"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/fatih",
+                        "names": [
+                            {
+                                "name": "structtag"
+                            },
+                            {
+                                "name": "color"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/common-nighthawk",
+                        "names": [
+                            {
+                                "name": "go-figure"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dimchansky",
+                        "names": [
+                            {
+                                "name": "utfbom"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/aws/protocol",
+                        "names": [
+                            {
+                                "name": "eventstream"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "google.golang.org",
+                        "names": [
+                            {
+                                "name": "genproto"
+                            },
+                            {
+                                "name": "grpc"
+                            },
+                            {
+                                "name": "protobuf"
+                            },
+                            {
+                                "name": "api"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-git/go-billy",
+                        "names": [
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/opencontainers",
+                        "names": [
+                            {
+                                "name": "image-spec"
+                            },
+                            {
+                                "name": "go-digest"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/polydawn",
+                        "names": [
+                            {
+                                "name": "refmt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/internal",
+                        "names": [
+                            {
+                                "name": "resourcemapping"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "4d63.com",
+                        "names": [
+                            {
+                                "name": "gocheckcompilerdirectives"
+                            },
+                            {
+                                "name": "gochecknoglobals"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/caarlos0/go-reddit",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azuread",
+                        "names": [
+                            {
+                                "name": "microsoft-authentication-library-for-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gitlab.com/gitlab-org/api",
+                        "names": [
+                            {
+                                "name": "client-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/lunixbochs",
+                        "names": [
+                            {
+                                "name": "struc"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "software.sslmate.com/src",
+                        "names": [
+                            {
+                                "name": "go-pkcs12"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.uber.org",
+                        "names": [
+                            {
+                                "name": "atomic"
+                            },
+                            {
+                                "name": "mock"
+                            },
+                            {
+                                "name": "multierr"
+                            },
+                            {
+                                "name": "zap"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cyclonedx",
+                        "names": [
+                            {
+                                "name": "cyclonedx-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-openapi/runtime",
+                        "names": [
+                            {
+                                "name": "server-middleware"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/buger",
+                        "names": [
+                            {
+                                "name": "jsonparser"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/invopop",
+                        "names": [
+                            {
+                                "name": "jsonschema"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/shopspring",
+                        "names": [
+                            {
+                                "name": "decimal"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gitlab.com/digitalxero",
+                        "names": [
+                            {
+                                "name": "go-conventional-commit"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "dev.gaijin.team/go",
+                        "names": [
+                            {
+                                "name": "golib"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/youmark",
+                        "names": [
+                            {
+                                "name": "pkcs8"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/manuelarte",
+                        "names": [
+                            {
+                                "name": "funcorder"
+                            },
+                            {
+                                "name": "embeddedstructfieldcheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/hashicorp/go-immutable-radix",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/jedib0t/go-pretty",
+                        "names": [
+                            {
+                                "name": "v6"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-toolsmith",
+                        "names": [
+                            {
+                                "name": "strparse"
+                            },
+                            {
+                                "name": "astfmt"
+                            },
+                            {
+                                "name": "astequal"
+                            },
+                            {
+                                "name": "typep"
+                            },
+                            {
+                                "name": "astcast"
+                            },
+                            {
+                                "name": "astp"
+                            },
+                            {
+                                "name": "astcopy"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cenkalti/backoff",
+                        "names": [
+                            {
+                                "name": "v4"
+                            },
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/detectors",
+                        "names": [
+                            {
+                                "name": "gcp"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/felixge",
+                        "names": [
+                            {
+                                "name": "httpsnoop"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/clipperhouse",
+                        "names": [
+                            {
+                                "name": "displaywidth"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/caarlos0",
+                        "names": [
+                            {
+                                "name": "go-version"
+                            },
+                            {
+                                "name": "log"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aleksi",
+                        "names": [
+                            {
+                                "name": "pointer"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/googleapis/gax-go",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/shibumi",
+                        "names": [
+                            {
+                                "name": "go-pathspec"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pandatix",
+                        "names": [
+                            {
+                                "name": "go-cvss"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "google.golang.org/genproto/googleapis",
+                        "names": [
+                            {
+                                "name": "rpc"
+                            },
+                            {
+                                "name": "api"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-xmlfmt",
+                        "names": [
+                            {
+                                "name": "xmlfmt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dghubble",
+                        "names": [
+                            {
+                                "name": "sling"
+                            },
+                            {
+                                "name": "oauth1"
+                            },
+                            {
+                                "name": "go-twitter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "deps.dev/util",
+                        "names": [
+                            {
+                                "name": "semver"
+                            },
+                            {
+                                "name": "resolve"
+                            },
+                            {
+                                "name": "pypi"
+                            },
+                            {
+                                "name": "maven"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/internal",
+                        "names": [
+                            {
+                                "name": "configsources"
+                            },
+                            {
+                                "name": "v4a"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kkhaike",
+                        "names": [
+                            {
+                                "name": "contextcheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "bitbucket.org/creachadair",
+                        "names": [
+                            {
+                                "name": "stringset"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sergi",
+                        "names": [
+                            {
+                                "name": "go-diff"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-git",
+                        "names": [
+                            {
+                                "name": "gcfg"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/masterminds/sprig",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cloud.google.com/go",
+                        "names": [
+                            {
+                                "name": "longrunning"
+                            },
+                            {
+                                "name": "storage"
+                            },
+                            {
+                                "name": "auth"
+                            },
+                            {
+                                "name": "monitoring"
+                            },
+                            {
+                                "name": "kms"
+                            },
+                            {
+                                "name": "iam"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ianlancetaylor",
+                        "names": [
+                            {
+                                "name": "demangle"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/micromdm",
+                        "names": [
+                            {
+                                "name": "plist"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "lukechampine.com",
+                        "names": [
+                            {
+                                "name": "blake3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/compose-spec/compose-go",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/otel/sdk",
+                        "names": [
+                            {
+                                "name": "metric"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/burntsushi",
+                        "names": [
+                            {
+                                "name": "toml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/service",
+                        "names": [
+                            {
+                                "name": "signin"
+                            },
+                            {
+                                "name": "ssooidc"
+                            },
+                            {
+                                "name": "ecrpublic"
+                            },
+                            {
+                                "name": "s3"
+                            },
+                            {
+                                "name": "ecr"
+                            },
+                            {
+                                "name": "sso"
+                            },
+                            {
+                                "name": "sts"
+                            },
+                            {
+                                "name": "kms"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/awslabs/amazon-ecr-credential-helper",
+                        "names": [
+                            {
+                                "name": "ecr-login"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/in-toto",
+                        "names": [
+                            {
+                                "name": "attestation"
+                            },
+                            {
+                                "name": "in-toto-golang"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/google/osv-scanner",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pb33f/ordered-map",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/contrib/instrumentation/net/http",
+                        "names": [
+                            {
+                                "name": "otelhttp"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-restruct",
+                        "names": [
+                            {
+                                "name": "restruct"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/azure-sdk-for-go/sdk",
+                        "names": [
+                            {
+                                "name": "azidentity"
+                            },
+                            {
+                                "name": "internal"
+                            },
+                            {
+                                "name": "azcore"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/feature/s3",
+                        "names": [
+                            {
+                                "name": "transfermanager"
+                            },
+                            {
+                                "name": "manager"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kevinburke",
+                        "names": [
+                            {
+                                "name": "ssh_config"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/nishanths",
+                        "names": [
+                            {
+                                "name": "exhaustive"
+                            },
+                            {
+                                "name": "predeclared"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/xeipuuv",
+                        "names": [
+                            {
+                                "name": "gojsonpointer"
+                            },
+                            {
+                                "name": "gojsonreference"
+                            },
+                            {
+                                "name": "gojsonschema"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/moby",
+                        "names": [
+                            {
+                                "name": "term"
+                            },
+                            {
+                                "name": "docker-image-spec"
+                            },
+                            {
+                                "name": "buildkit"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/onsi/ginkgo",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/service/internal",
+                        "names": [
+                            {
+                                "name": "s3shared"
+                            },
+                            {
+                                "name": "presigned-url"
+                            },
+                            {
+                                "name": "accept-encoding"
+                            },
+                            {
+                                "name": "checksum"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ldez",
+                        "names": [
+                            {
+                                "name": "usetesting"
+                            },
+                            {
+                                "name": "tagliatelle"
+                            },
+                            {
+                                "name": "grignotin"
+                            },
+                            {
+                                "name": "gomoddirectives"
+                            },
+                            {
+                                "name": "exptostd"
+                            },
+                            {
+                                "name": "structtags"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sourcegraph",
+                        "names": [
+                            {
+                                "name": "go-diff"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-jose/go-jose",
+                        "names": [
+                            {
+                                "name": "v4"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-git/go-git",
+                        "names": [
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go-simpler.org",
+                        "names": [
+                            {
+                                "name": "sloglint"
+                            },
+                            {
+                                "name": "musttag"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "code.gitea.io/sdk",
+                        "names": [
+                            {
+                                "name": "gitea"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cloud.google.com/go/compute",
+                        "names": [
+                            {
+                                "name": "metadata"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/fsnotify",
+                        "names": [
+                            {
+                                "name": "fsnotify"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ipfs/go-log",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/goreleaser/nfpm",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-ole",
+                        "names": [
+                            {
+                                "name": "go-ole"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/containerd",
+                        "names": [
+                            {
+                                "name": "errdefs"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gorilla",
+                        "names": [
+                            {
+                                "name": "websocket"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gehirninc",
+                        "names": [
+                            {
+                                "name": "crypt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/protonmail",
+                        "names": [
+                            {
+                                "name": "go-crypto"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/envoyproxy/go-control-plane",
+                        "names": [
+                            {
+                                "name": "envoy"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alingse",
+                        "names": [
+                            {
+                                "name": "nilnesserr"
+                            },
+                            {
+                                "name": "asasalint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/daixiang0",
+                        "names": [
+                            {
+                                "name": "gci"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/canonical",
+                        "names": [
+                            {
+                                "name": "chisel-manifest"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/godoc-lint",
+                        "names": [
+                            {
+                                "name": "godoc-lint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/nakabonne",
+                        "names": [
+                            {
+                                "name": "nestif"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tomarrell/wrapcheck",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "mvdan.cc/sh",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tink-crypto/tink-go",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/clickhouse",
+                        "names": [
+                            {
+                                "name": "clickhouse-go-linter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tetratelabs",
+                        "names": [
+                            {
+                                "name": "wazero"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/yusufpapurcu",
+                        "names": [
+                            {
+                                "name": "wmi"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cyberphone",
+                        "names": [
+                            {
+                                "name": "json-canonicalization"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/anchore",
+                        "names": [
+                            {
+                                "name": "go-struct-converter"
+                            },
+                            {
+                                "name": "go-macholibre"
+                            },
+                            {
+                                "name": "go-lzo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/asaskevich",
+                        "names": [
+                            {
+                                "name": "govalidator"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "www.velocidex.com/golang",
+                        "names": [
+                            {
+                                "name": "go-ntfs"
+                            },
+                            {
+                                "name": "regparser"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/github",
+                        "names": [
+                            {
+                                "name": "smimesign"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sonatard",
+                        "names": [
+                            {
+                                "name": "noctx"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/velocidex/yaml",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/h2non",
+                        "names": [
+                            {
+                                "name": "filetype"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "codeberg.org/polyfloyd",
+                        "names": [
+                            {
+                                "name": "go-errorlint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws",
+                        "names": [
+                            {
+                                "name": "aws-sdk-go-v2"
+                            },
+                            {
+                                "name": "smithy-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/mgechev",
+                        "names": [
+                            {
+                                "name": "revive"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/blizzy78",
+                        "names": [
+                            {
+                                "name": "varnamelen"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dlclark/regexp2",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dave",
+                        "names": [
+                            {
+                                "name": "dst"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/masahiro331",
+                        "names": [
+                            {
+                                "name": "go-ext4-filesystem"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/timakin",
+                        "names": [
+                            {
+                                "name": "bodyclose"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/icholy",
+                        "names": [
+                            {
+                                "name": "digest"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/matoous",
+                        "names": [
+                            {
+                                "name": "godox"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "osv.dev/bindings",
+                        "names": [
+                            {
+                                "name": "go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/quasilyte/go-ruleguard",
+                        "names": [
+                            {
+                                "name": "dsl"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/containerd/typeurl",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/macabu",
+                        "names": [
+                            {
+                                "name": "inamedparam"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alecthomas/chroma",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/golangci/golangci-lint",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/protocolbuffers",
+                        "names": [
+                            {
+                                "name": "txtpbfmt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sigstore",
+                        "names": [
+                            {
+                                "name": "protobuf-specs"
+                            },
+                            {
+                                "name": "sigstore-go"
+                            },
+                            {
+                                "name": "sigstore"
+                            },
+                            {
+                                "name": "rekor"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/muesli",
+                        "names": [
+                            {
+                                "name": "roff"
+                            },
+                            {
+                                "name": "mango"
+                            },
+                            {
+                                "name": "mango-cobra"
+                            },
+                            {
+                                "name": "cancelreader"
+                            },
+                            {
+                                "name": "mango-pflag"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/hmarr",
+                        "names": [
+                            {
+                                "name": "codeowners"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/rivo",
+                        "names": [
+                            {
+                                "name": "uniseg"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/opentracing",
+                        "names": [
+                            {
+                                "name": "opentracing-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-errors",
+                        "names": [
+                            {
+                                "name": "errors"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cockroachdb/apd",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/jedisct1",
+                        "names": [
+                            {
+                                "name": "go-minisign"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ryancurrah",
+                        "names": [
+                            {
+                                "name": "gomodguard"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dsoprea",
+                        "names": [
+                            {
+                                "name": "go-logging"
+                            },
+                            {
+                                "name": "go-exfat"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/karamaru-alpha",
+                        "names": [
+                            {
+                                "name": "copyloopvar"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kylelemons",
+                        "names": [
+                            {
+                                "name": "godebug"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bazelbuild",
+                        "names": [
+                            {
+                                "name": "buildtools"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/modelcontextprotocol",
+                        "names": [
+                            {
+                                "name": "go-sdk"
+                            },
+                            {
+                                "name": "registry"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-openapi/swag",
+                        "names": [
+                            {
+                                "name": "typeutils"
+                            },
+                            {
+                                "name": "yamlutils"
+                            },
+                            {
+                                "name": "netutils"
+                            },
+                            {
+                                "name": "stringutils"
+                            },
+                            {
+                                "name": "fileutils"
+                            },
+                            {
+                                "name": "conv"
+                            },
+                            {
+                                "name": "loading"
+                            },
+                            {
+                                "name": "pools"
+                            },
+                            {
+                                "name": "jsonutils"
+                            },
+                            {
+                                "name": "cmdutils"
+                            },
+                            {
+                                "name": "mangling"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ssgreg/nlreturn",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/masterminds/semver",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "charm.land/lipgloss",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/grpc-ecosystem/grpc-gateway",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sirupsen",
+                        "names": [
+                            {
+                                "name": "logrus"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "k8s.io",
+                        "names": [
+                            {
+                                "name": "utils"
+                            },
+                            {
+                                "name": "apimachinery"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cuelang.org",
+                        "names": [
+                            {
+                                "name": "go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/lucasb-eyer",
+                        "names": [
+                            {
+                                "name": "go-colorful"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/contrib/detectors",
+                        "names": [
+                            {
+                                "name": "gcp"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/blacktop",
+                        "names": [
+                            {
+                                "name": "go-macho"
+                            },
+                            {
+                                "name": "go-dwarf"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "",
+                        "names": [
+                            {
+                                "name": "gocloud.dev"
+                            },
+                            {
+                                "name": "stdlib"
+                            },
+                            {
+                                "name": "go.opencensus.io"
+                            },
+                            {
+                                "name": "actionlint.kjanat.dev"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/skeema",
+                        "names": [
+                            {
+                                "name": "knownhosts"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/abirdcfly",
+                        "names": [
+                            {
+                                "name": "dupword"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/leonklingele",
+                        "names": [
+                            {
+                                "name": "grouper"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/golang",
+                        "names": [
+                            {
+                                "name": "groupcache"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bombsimon/logrusr",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gabriel-vasile",
+                        "names": [
+                            {
+                                "name": "mimetype"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/golang-jwt/jwt",
+                        "names": [
+                            {
+                                "name": "v4"
+                            },
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/owenrumney/go-sarif",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/envoyproxy",
+                        "names": [
+                            {
+                                "name": "protoc-gen-validate"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/digitorus",
+                        "names": [
+                            {
+                                "name": "pkcs7"
+                            },
+                            {
+                                "name": "timestamp"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sigstore/timestamp-authority",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ccojocar",
+                        "names": [
+                            {
+                                "name": "zxcvbn-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/goreleaser",
+                        "names": [
+                            {
+                                "name": "quill"
+                            },
+                            {
+                                "name": "chglog"
+                            },
+                            {
+                                "name": "fileglob"
+                            },
+                            {
+                                "name": "go-shellwords"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/saferwall",
+                        "names": [
+                            {
+                                "name": "pe"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/otel",
+                        "names": [
+                            {
+                                "name": "metric"
+                            },
+                            {
+                                "name": "trace"
+                            },
+                            {
+                                "name": "sdk"
+                            },
+                            {
+                                "name": "log"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "dev.gaijin.team/go/exhaustruct",
+                        "names": [
+                            {
+                                "name": "v4"
+                            },
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/charmbracelet",
+                        "names": [
+                            {
+                                "name": "fang"
+                            },
+                            {
+                                "name": "colorprofile"
+                            },
+                            {
+                                "name": "ultraviolet"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/oklog/ulid",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aead",
+                        "names": [
+                            {
+                                "name": "serpent"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/hashicorp",
+                        "names": [
+                            {
+                                "name": "go-retryablehttp"
+                            },
+                            {
+                                "name": "go-version"
+                            },
+                            {
+                                "name": "go-cleanhttp"
+                            },
+                            {
+                                "name": "golang-lru"
+                            },
+                            {
+                                "name": "go-multierror"
+                            },
+                            {
+                                "name": "errwrap"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cloud.google.com",
+                        "names": [
+                            {
+                                "name": "go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/huandu",
+                        "names": [
+                            {
+                                "name": "xstrings"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ncruces",
+                        "names": [
+                            {
+                                "name": "go-strftime"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sashamelentyev",
+                        "names": [
+                            {
+                                "name": "usestdlibvars"
+                            },
+                            {
+                                "name": "interfacebloat"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/yeya24",
+                        "names": [
+                            {
+                                "name": "promlinter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sagikazarmark",
+                        "names": [
+                            {
+                                "name": "locafero"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/spiffe/go-spiffe",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sanposhiho/wastedassign",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/distribution",
+                        "names": [
+                            {
+                                "name": "reference"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/adminbenni",
+                        "names": [
+                            {
+                                "name": "iota-mixing"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sassoftware",
+                        "names": [
+                            {
+                                "name": "relic"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/munnerz",
+                        "names": [
+                            {
+                                "name": "goautoneg"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "honnef.co/go",
+                        "names": [
+                            {
+                                "name": "tools"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/evanphx/json-patch",
+                        "names": [
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tetafro",
+                        "names": [
+                            {
+                                "name": "godot"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pelletier/go-toml",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/mattn",
+                        "names": [
+                            {
+                                "name": "go-colorable"
+                            },
+                            {
+                                "name": "go-shellwords"
+                            },
+                            {
+                                "name": "go-runewidth"
+                            },
+                            {
+                                "name": "go-mastodon"
+                            },
+                            {
+                                "name": "go-isatty"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/wagoodman",
+                        "names": [
+                            {
+                                "name": "go-progress"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alexkohler",
+                        "names": [
+                            {
+                                "name": "prealloc"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alecthomas",
+                        "names": [
+                            {
+                                "name": "go-check-sumtype"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "codeberg.org/chavacava",
+                        "names": [
+                            {
+                                "name": "garif"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gordonklaus",
+                        "names": [
+                            {
+                                "name": "ineffassign"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/moby/moby",
+                        "names": [
+                            {
+                                "name": "client"
+                            },
+                            {
+                                "name": "api"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/microsoft",
+                        "names": [
+                            {
+                                "name": "go-winio"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/theupdateframework/go-tuf",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/42wim",
+                        "names": [
+                            {
+                                "name": "httpsig"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/microsoft/azure-devops-go-api/azuredevops",
+                        "names": [
+                            {
+                                "name": "v7"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/djherbis",
+                        "names": [
+                            {
+                                "name": "times"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/mitchellh",
+                        "names": [
+                            {
+                                "name": "go-wordwrap"
+                            },
+                            {
+                                "name": "go-homedir"
+                            },
+                            {
+                                "name": "reflectwalk"
+                            },
+                            {
+                                "name": "copystructure"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/moricho",
+                        "names": [
+                            {
+                                "name": "tparallel"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/erikvarga",
+                        "names": [
+                            {
+                                "name": "go-rpmdb"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kisielk",
+                        "names": [
+                            {
+                                "name": "errcheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/securego/gosec",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gobwas",
+                        "names": [
+                            {
+                                "name": "glob"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ossf/osv-schema/bindings",
+                        "names": [
+                            {
+                                "name": "go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/denis-tingaikin",
+                        "names": [
+                            {
+                                "name": "go-header"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bahlo",
+                        "names": [
+                            {
+                                "name": "generic-list-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/spf13",
+                        "names": [
+                            {
+                                "name": "viper"
+                            },
+                            {
+                                "name": "afero"
+                            },
+                            {
+                                "name": "cast"
+                            },
+                            {
+                                "name": "cobra"
+                            },
+                            {
+                                "name": "pflag"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cuelabs.dev/go/oci",
+                        "names": [
+                            {
+                                "name": "ociregistry"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/goreleaser/goreleaser",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/rust-secure-code",
+                        "names": [
+                            {
+                                "name": "go-rustaudit"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/nunnatsa",
+                        "names": [
+                            {
+                                "name": "ginkgolinter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/minio",
+                        "names": [
+                            {
+                                "name": "sha256-simd"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/agext",
+                        "names": [
+                            {
+                                "name": "levenshtein"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/coder",
+                        "names": [
+                            {
+                                "name": "websocket"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/velocidex",
+                        "names": [
+                            {
+                                "name": "json"
+                            },
+                            {
+                                "name": "ordereddict"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/stretchr",
+                        "names": [
+                            {
+                                "name": "testify"
+                            },
+                            {
+                                "name": "objx"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/timonwong",
+                        "names": [
+                            {
+                                "name": "loggercheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/go-autorest/autorest/azure",
+                        "names": [
+                            {
+                                "name": "cli"
+                            },
+                            {
+                                "name": "auth"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ipfs",
+                        "names": [
+                            {
+                                "name": "go-ipld-format"
+                            },
+                            {
+                                "name": "go-block-format"
+                            },
+                            {
+                                "name": "go-ipfs-util"
+                            },
+                            {
+                                "name": "go-cid"
+                            },
+                            {
+                                "name": "go-metrics-interface"
+                            },
+                            {
+                                "name": "go-log"
+                            },
+                            {
+                                "name": "go-ipld-cbor"
+                            },
+                            {
+                                "name": "bbloom"
+                            },
+                            {
+                                "name": "go-datastore"
+                            },
+                            {
+                                "name": "go-ipfs-blockstore"
+                            },
+                            {
+                                "name": "go-ipfs-ds-help"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ckaznocha",
+                        "names": [
+                            {
+                                "name": "intrange"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alwxsin",
+                        "names": [
+                            {
+                                "name": "noinlineerr"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/robfig/cron",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/mirrexone",
+                        "names": [
+                            {
+                                "name": "unqueryvet"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-fed",
+                        "names": [
+                            {
+                                "name": "httpsig"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/otiai10",
+                        "names": [
+                            {
+                                "name": "copy"
+                            },
+                            {
+                                "name": "mint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tommy-muehle/go-mnd",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/quasilyte/regex",
+                        "names": [
+                            {
+                                "name": "syntax"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gogo",
+                        "names": [
+                            {
+                                "name": "protobuf"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ultraware",
+                        "names": [
+                            {
+                                "name": "whitespace"
+                            },
+                            {
+                                "name": "funlen"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kulti",
+                        "names": [
+                            {
+                                "name": "thelper"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/avast/retry-go",
+                        "names": [
+                            {
+                                "name": "v4"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ghostiam",
+                        "names": [
+                            {
+                                "name": "protogetter"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/xo",
+                        "names": [
+                            {
+                                "name": "terminfo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/atc0005/go-teams-notify",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/mr-tron",
+                        "names": [
+                            {
+                                "name": "base58"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/secure-systems-lab",
+                        "names": [
+                            {
+                                "name": "go-securesystemslib"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tonistiigi",
+                        "names": [
+                            {
+                                "name": "go-csvvalue"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/jbenet",
+                        "names": [
+                            {
+                                "name": "go-context"
+                            },
+                            {
+                                "name": "goprocess"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tklauser",
+                        "names": [
+                            {
+                                "name": "numcpus"
+                            },
+                            {
+                                "name": "go-sysconf"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "modernc.org",
+                        "names": [
+                            {
+                                "name": "memory"
+                            },
+                            {
+                                "name": "mathutil"
+                            },
+                            {
+                                "name": "libc"
+                            },
+                            {
+                                "name": "sqlite"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sigstore/rekor-tiles",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/kunwardeep",
+                        "names": [
+                            {
+                                "name": "paralleltest"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pjbgf",
+                        "names": [
+                            {
+                                "name": "sha1cd"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "mvdan.cc",
+                        "names": [
+                            {
+                                "name": "gofumpt"
+                            },
+                            {
+                                "name": "unparam"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cncf/xds",
+                        "names": [
+                            {
+                                "name": "go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "sigs.k8s.io",
+                        "names": [
+                            {
+                                "name": "yaml"
+                            },
+                            {
+                                "name": "release-utils"
+                            },
+                            {
+                                "name": "kind"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cespare/xxhash",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/feature/ec2",
+                        "names": [
+                            {
+                                "name": "imds"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ashanbrown/forbidigo",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/onsi",
+                        "names": [
+                            {
+                                "name": "gomega"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/shirou",
+                        "names": [
+                            {
+                                "name": "gopsutil"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/yagipy",
+                        "names": [
+                            {
+                                "name": "maintidx"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/chrismellard",
+                        "names": [
+                            {
+                                "name": "docker-credential-acr-env"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/theupdateframework",
+                        "names": [
+                            {
+                                "name": "go-tuf"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gostaticanalysis",
+                        "names": [
+                            {
+                                "name": "comment"
+                            },
+                            {
+                                "name": "analysisutil"
+                            },
+                            {
+                                "name": "forcetypeassert"
+                            },
+                            {
+                                "name": "nilerr"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/hexops",
+                        "names": [
+                            {
+                                "name": "gotextdiff"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/4meepo",
+                        "names": [
+                            {
+                                "name": "tagalign"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/rogpeppe",
+                        "names": [
+                            {
+                                "name": "go-internal"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ryancurrah/gomodguard",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/prometheus",
+                        "names": [
+                            {
+                                "name": "procfs"
+                            },
+                            {
+                                "name": "client_model"
+                            },
+                            {
+                                "name": "common"
+                            },
+                            {
+                                "name": "client_golang"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/googleapis",
+                        "names": [
+                            {
+                                "name": "enterprise-certificate-proxy"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ykadowak",
+                        "names": [
+                            {
+                                "name": "zerologlint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/openpeedeep/depguard",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/tidwall",
+                        "names": [
+                            {
+                                "name": "pretty"
+                            },
+                            {
+                                "name": "jsonc"
+                            },
+                            {
+                                "name": "gjson"
+                            },
+                            {
+                                "name": "match"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/segmentio",
+                        "names": [
+                            {
+                                "name": "asm"
+                            },
+                            {
+                                "name": "encoding"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/quasilyte",
+                        "names": [
+                            {
+                                "name": "gogrep"
+                            },
+                            {
+                                "name": "stdinfo"
+                            },
+                            {
+                                "name": "go-ruleguard"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/antonboom",
+                        "names": [
+                            {
+                                "name": "testifylint"
+                            },
+                            {
+                                "name": "nilnil"
+                            },
+                            {
+                                "name": "errname"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.etcd.io",
+                        "names": [
+                            {
+                                "name": "bbolt"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/xanzy",
+                        "names": [
+                            {
+                                "name": "ssh-agent"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/planetscale",
+                        "names": [
+                            {
+                                "name": "vtprotobuf"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cyphar",
+                        "names": [
+                            {
+                                "name": "filepath-securejoin"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/santhosh-tekuri/jsonschema",
+                        "names": [
+                            {
+                                "name": "v6"
+                            },
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/fzipp",
+                        "names": [
+                            {
+                                "name": "gocyclo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/go-autorest/autorest",
+                        "names": [
+                            {
+                                "name": "date"
+                            },
+                            {
+                                "name": "adal"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/yosida95/uritemplate",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/gofrs",
+                        "names": [
+                            {
+                                "name": "flock"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/elliotwutingfeng",
+                        "names": [
+                            {
+                                "name": "asciiset"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.digitalxero.dev",
+                        "names": [
+                            {
+                                "name": "rpm"
+                            },
+                            {
+                                "name": "go-msix"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/inconshreveable",
+                        "names": [
+                            {
+                                "name": "mousetrap"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sivchari",
+                        "names": [
+                            {
+                                "name": "containedctx"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/google",
+                        "names": [
+                            {
+                                "name": "wire"
+                            },
+                            {
+                                "name": "certificate-transparency-go"
+                            },
+                            {
+                                "name": "go-querystring"
+                            },
+                            {
+                                "name": "ko"
+                            },
+                            {
+                                "name": "go-cmp"
+                            },
+                            {
+                                "name": "osv-scalibr"
+                            },
+                            {
+                                "name": "jsonschema-go"
+                            },
+                            {
+                                "name": "go-containerregistry"
+                            },
+                            {
+                                "name": "pprof"
+                            },
+                            {
+                                "name": "s2a-go"
+                            },
+                            {
+                                "name": "addlicense"
+                            },
+                            {
+                                "name": "uuid"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/auto",
+                        "names": [
+                            {
+                                "name": "sdk"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/masterminds",
+                        "names": [
+                            {
+                                "name": "goutils"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/curioswitch",
+                        "names": [
+                            {
+                                "name": "go-reassign"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "dario.cat",
+                        "names": [
+                            {
+                                "name": "mergo"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/deitch",
+                        "names": [
+                            {
+                                "name": "magic"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/torg-as",
+                        "names": [
+                            {
+                                "name": "problematic"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure/azure-sdk-for-go/sdk/storage",
+                        "names": [
+                            {
+                                "name": "azblob"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-critic",
+                        "names": [
+                            {
+                                "name": "go-critic"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dustin",
+                        "names": [
+                            {
+                                "name": "go-humanize"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/dprotaso",
+                        "names": [
+                            {
+                                "name": "go-yit"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/coreos/go-oidc",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/subosito",
+                        "names": [
+                            {
+                                "name": "gotenv"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/package-url",
+                        "names": [
+                            {
+                                "name": "packageurl-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "cel.dev",
+                        "names": [
+                            {
+                                "name": "expr"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/golangci",
+                        "names": [
+                            {
+                                "name": "gofmt"
+                            },
+                            {
+                                "name": "revgrep"
+                            },
+                            {
+                                "name": "go-printf-func-name"
+                            },
+                            {
+                                "name": "swaggoswag"
+                            },
+                            {
+                                "name": "unconvert"
+                            },
+                            {
+                                "name": "dupl"
+                            },
+                            {
+                                "name": "asciicheck"
+                            },
+                            {
+                                "name": "rowserrcheck"
+                            },
+                            {
+                                "name": "plugin-module-register"
+                            },
+                            {
+                                "name": "golines"
+                            },
+                            {
+                                "name": "misspell"
+                            },
+                            {
+                                "name": "canonicalheader"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/transparency-dev",
+                        "names": [
+                            {
+                                "name": "formats"
+                            },
+                            {
+                                "name": "merkle"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/scylladb",
+                        "names": [
+                            {
+                                "name": "go-set"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/shurcool",
+                        "names": [
+                            {
+                                "name": "githubv4"
+                            },
+                            {
+                                "name": "graphql"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/slack-go",
+                        "names": [
+                            {
+                                "name": "slack"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2/internal/endpoints",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ryanrolds",
+                        "names": [
+                            {
+                                "name": "sqlclosecheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/ulikunitz",
+                        "names": [
+                            {
+                                "name": "xz"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/containerd/errdefs",
+                        "names": [
+                            {
+                                "name": "pkg"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/edsrzf",
+                        "names": [
+                            {
+                                "name": "mmap-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/charithe",
+                        "names": [
+                            {
+                                "name": "durationcheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/catenacyber",
+                        "names": [
+                            {
+                                "name": "perfsprint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/exporter",
+                        "names": [
+                            {
+                                "name": "metric"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bkielbasa",
+                        "names": [
+                            {
+                                "name": "cyclop"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/firefart",
+                        "names": [
+                            {
+                                "name": "nonamedreturns"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gopkg.in/alexcesaro",
+                        "names": [
+                            {
+                                "name": "quotedprintable.v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io",
+                        "names": [
+                            {
+                                "name": "otel"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/emirpasic",
+                        "names": [
+                            {
+                                "name": "gods"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/emicklei",
+                        "names": [
+                            {
+                                "name": "proto"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc",
+                        "names": [
+                            {
+                                "name": "otelgrpc"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "golang.org/x",
+                        "names": [
+                            {
+                                "name": "text"
+                            },
+                            {
+                                "name": "net"
+                            },
+                            {
+                                "name": "tools"
+                            },
+                            {
+                                "name": "term"
+                            },
+                            {
+                                "name": "time"
+                            },
+                            {
+                                "name": "vuln"
+                            },
+                            {
+                                "name": "telemetry"
+                            },
+                            {
+                                "name": "oauth2"
+                            },
+                            {
+                                "name": "mod"
+                            },
+                            {
+                                "name": "xerrors"
+                            },
+                            {
+                                "name": "crypto"
+                            },
+                            {
+                                "name": "sync"
+                            },
+                            {
+                                "name": "sys"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/alfatraining",
+                        "names": [
+                            {
+                                "name": "structtag"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/uudashr",
+                        "names": [
+                            {
+                                "name": "iface"
+                            },
+                            {
+                                "name": "gocognit"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/sigstore/cosign",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/blang",
+                        "names": [
+                            {
+                                "name": "semver"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/whyrusleeping",
+                        "names": [
+                            {
+                                "name": "cbor-gen"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-logr",
+                        "names": [
+                            {
+                                "name": "stdr"
+                            },
+                            {
+                                "name": "logr"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/spaolacci",
+                        "names": [
+                            {
+                                "name": "murmur3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/blakesmith",
+                        "names": [
+                            {
+                                "name": "ar"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/google/go-github",
+                        "names": [
+                            {
+                                "name": "v82"
+                            },
+                            {
+                                "name": "v88"
+                            },
+                            {
+                                "name": "v93"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-task/slim-sprig",
+                        "names": [
+                            {
+                                "name": "v3"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "gitlab.com/bosi",
+                        "names": [
+                            {
+                                "name": "decorder"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/multiformats",
+                        "names": [
+                            {
+                                "name": "go-base32"
+                            },
+                            {
+                                "name": "go-varint"
+                            },
+                            {
+                                "name": "go-base36"
+                            },
+                            {
+                                "name": "go-multihash"
+                            },
+                            {
+                                "name": "go-multibase"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/remyoudompheng",
+                        "names": [
+                            {
+                                "name": "bigfft"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/clipperhouse/uax29",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pelletier",
+                        "names": [
+                            {
+                                "name": "go-toml"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/butuzov",
+                        "names": [
+                            {
+                                "name": "mirror"
+                            },
+                            {
+                                "name": "ireturn"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/agnivade",
+                        "names": [
+                            {
+                                "name": "levenshtein"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.mozilla.org",
+                        "names": [
+                            {
+                                "name": "pkcs7"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/julz",
+                        "names": [
+                            {
+                                "name": "importas"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "k8s.io/klog",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/pierrec/lz4",
+                        "names": [
+                            {
+                                "name": "v4"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bmatcuk/doublestar",
+                        "names": [
+                            {
+                                "name": "v4"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/charmbracelet/x",
+                        "names": [
+                            {
+                                "name": "term"
+                            },
+                            {
+                                "name": "windows"
+                            },
+                            {
+                                "name": "termios"
+                            },
+                            {
+                                "name": "ansi"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/bombsimon/wsl",
+                        "names": [
+                            {
+                                "name": "v4"
+                            },
+                            {
+                                "name": "v5"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "deps.dev/api",
+                        "names": [
+                            {
+                                "name": "v3"
+                            },
+                            {
+                                "name": "v3alpha"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/raeperd",
+                        "names": [
+                            {
+                                "name": "recvcheck"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/docker",
+                        "names": [
+                            {
+                                "name": "go-connections"
+                            },
+                            {
+                                "name": "docker-credential-helpers"
+                            },
+                            {
+                                "name": "cli"
+                            },
+                            {
+                                "name": "go-units"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-viper/mapstructure",
+                        "names": [
+                            {
+                                "name": "v2"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/azure",
+                        "names": [
+                            {
+                                "name": "go-autorest"
+                            },
+                            {
+                                "name": "go-ansiterm"
+                            },
+                            {
+                                "name": "azure-sdk-for-go"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/beorn7",
+                        "names": [
+                            {
+                                "name": "perks"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/aws/aws-sdk-go-v2",
+                        "names": [
+                            {
+                                "name": "config"
+                            },
+                            {
+                                "name": "credentials"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/go-openapi",
+                        "names": [
+                            {
+                                "name": "errors"
+                            },
+                            {
+                                "name": "swag"
+                            },
+                            {
+                                "name": "runtime"
+                            },
+                            {
+                                "name": "spec"
+                            },
+                            {
+                                "name": "jsonreference"
+                            },
+                            {
+                                "name": "strfmt"
+                            },
+                            {
+                                "name": "analysis"
+                            },
+                            {
+                                "name": "loads"
+                            },
+                            {
+                                "name": "jsonpointer"
+                            },
+                            {
+                                "name": "validate"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "go.augendre.info",
+                        "names": [
+                            {
+                                "name": "fatcontext"
+                            },
+                            {
+                                "name": "arangolint"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/djarvur",
+                        "names": [
+                            {
+                                "name": "go-err113"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/cloudflare",
+                        "names": [
+                            {
+                                "name": "circl"
+                            }
+                        ]
+                    },
+                    {
+                        "namespace": "github.com/olekukonko",
+                        "names": [
+                            {
+                                "name": "ll"
+                            },
+                            {
+                                "name": "tablewriter"
+                            },
+                            {
+                                "name": "errors"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,42 @@
+{
+  "ecosystem": "npm",
+  "repo": "colinhacks/zod",
+  "package": "zod",
+  "syft": {
+    "sbom_path": "data/sboms/colinhacks__zod.cdx.json",
+    "total_components": 1299,
+    "unique_purls": 1281,
+    "missing_purl_count": 9,
+    "missing_purl_pct": 0.69,
+    "osv_raw_hits": 149,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 48,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "4.6.7",
+    "root_scorecard": 5.1,
+    "descendant_count": 0,
+    "scored_descendants": 0,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "npm",
+        "name": "zod",
+        "version": "4.6.7",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/colinhacks/zod",
+        "repo_status": "ok",
+        "scorecard": 5.1
+      }
+    ]
+  }
+}

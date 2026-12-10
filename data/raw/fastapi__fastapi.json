@@ -1,0 +1,108 @@
+{
+  "ecosystem": "pypi",
+  "repo": "fastapi/fastapi",
+  "package": "fastapi",
+  "syft": {
+    "sbom_path": "data/sboms/fastapi__fastapi.cdx.json",
+    "total_components": 250,
+    "unique_purls": 186,
+    "missing_purl_count": 19,
+    "missing_purl_pct": 7.6,
+    "osv_raw_hits": 3,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 1,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok_fallback_version",
+    "version": "0.99.1",
+    "root_scorecard": 7.1,
+    "descendant_count": 5,
+    "scored_descendants": 5,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 1,
+    "nodes": [
+      {
+        "system": "pypi",
+        "name": "fastapi",
+        "version": "0.99.1",
+        "depth": 0,
+        "osv_ids": [
+          "PYSEC-2024-38"
+        ],
+        "repo": "github.com/tiangolo/fastapi",
+        "repo_status": "ok",
+        "scorecard": 7.1
+      },
+      {
+        "system": "pypi",
+        "name": "anyio",
+        "version": "4.16.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/agronholm/anyio",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "pypi",
+        "name": "idna",
+        "version": "3.21.0",
+        "depth": 3,
+        "osv_ids": [],
+        "repo": "github.com/kjd/idna",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "pypi",
+        "name": "pydantic",
+        "version": "1.10.27",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pydantic/pydantic",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "pypi",
+        "name": "starlette",
+        "version": "0.27.0",
+        "depth": 1,
+        "osv_ids": [
+          "GHSA-2c2j-9gv5-cj73",
+          "GHSA-82w8-qh3p-5jfq",
+          "GHSA-86qp-5c8j-p5mr",
+          "GHSA-f96h-pmfr-66vw",
+          "GHSA-jp82-jpqv-5vv3",
+          "GHSA-wqp7-x3pw-xc5r",
+          "GHSA-x746-7m8f-x49c",
+          "PYSEC-2026-161",
+          "PYSEC-2026-1941",
+          "PYSEC-2026-1943",
+          "PYSEC-2026-2280",
+          "PYSEC-2026-2281",
+          "PYSEC-2026-248",
+          "PYSEC-2026-249"
+        ],
+        "repo": "github.com/encode/starlette",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "pypi",
+        "name": "typing-extensions",
+        "version": "4.16.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/python/typing_extensions",
+        "repo_status": "ok",
+        "scorecard": 8.7
+      }
+    ]
+  }
+}

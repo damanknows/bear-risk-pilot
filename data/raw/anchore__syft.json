@@ -1,0 +1,3424 @@
+{
+  "ecosystem": "go",
+  "repo": "anchore/syft",
+  "package": "github.com/anchore/syft",
+  "syft": {
+    "sbom_path": "data/sboms/anchore__syft.cdx.json",
+    "total_components": 2719,
+    "unique_purls": 1316,
+    "missing_purl_count": 692,
+    "missing_purl_pct": 25.45,
+    "osv_raw_hits": 1303,
+    "osv_toolchain_hits": 136,
+    "osv_toolchain_pkgs": 1,
+    "osv_third_party_pkgs": 157,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok_gomod_fallback",
+    "version": "go.mod",
+    "root_scorecard": 8,
+    "descendant_count": 338,
+    "scored_descendants": 288,
+    "unknown_scorecard_count": 50,
+    "unknown_scorecard_pct": 14.79,
+    "low_score_lt5_count": 139,
+    "osv_matched_descendants": 1,
+    "nodes": [
+      {
+        "system": "go",
+        "name": "github.com/anchore/syft",
+        "version": "HEAD",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/anchore/syft",
+        "repo_status": "ok",
+        "scorecard": 8
+      },
+      {
+        "system": "go",
+        "name": "github.com/BurntSushi/toml",
+        "version": "v1.6.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/burntsushi/toml",
+        "repo_status": "ok",
+        "scorecard": 4.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/CycloneDX/cyclonedx-go",
+        "version": "v0.12.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/cyclonedx/cyclonedx-go",
+        "repo_status": "ok",
+        "scorecard": 7.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/Masterminds/semver/v3",
+        "version": "v3.5.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/masterminds/semver",
+        "repo_status": "ok",
+        "scorecard": 6.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/Masterminds/sprig/v3",
+        "version": "v3.3.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/masterminds/sprig",
+        "repo_status": "ok",
+        "scorecard": 4.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/OneOfOne/xxhash",
+        "version": "v1.2.8",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/oneofone/xxhash",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/acarl005/stripansi",
+        "version": "v0.0.0-20180116102854-5a71ef0e047d",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/acarl005/stripansi",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/acobaugh/osrelease",
+        "version": "v0.1.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/acobaugh/osrelease",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/adrg/xdg",
+        "version": "v0.5.3",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/adrg/xdg",
+        "repo_status": "ok",
+        "scorecard": 5.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/bubbly",
+        "version": "v0.2.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/bubbly",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/clio",
+        "version": "v0.1.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/clio",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/fangs",
+        "version": "v0.1.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/fangs",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-collections",
+        "version": "v0.1.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-collections",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-homedir",
+        "version": "v0.1.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-homedir",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-logger",
+        "version": "v0.2.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-logger",
+        "repo_status": "ok",
+        "scorecard": 7.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-macholibre",
+        "version": "v0.1.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-macholibre",
+        "repo_status": "ok",
+        "scorecard": 7.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-rpmdb",
+        "version": "v0.2.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-rpmdb",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-sync",
+        "version": "v0.1.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-sync",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-version",
+        "version": "v1.2.2-0.20200701162849-18adb9c92b9b",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-version",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/packageurl-go",
+        "version": "v0.2.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/packageurl-go",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/stereoscope",
+        "version": "v0.4.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anchore/stereoscope",
+        "repo_status": "ok",
+        "scorecard": 8.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/anmitsu/go-shlex",
+        "version": "v0.0.0-20200514113438-38f4b401e2be",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/anmitsu/go-shlex",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/aquasecurity/go-pep440-version",
+        "version": "v0.0.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/aquasecurity/go-pep440-version",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/bitnami/go-version",
+        "version": "v0.0.0-20250131085805-b1f57a8634ef",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/bitnami/go-version",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/blakesmith/ar",
+        "version": "v0.0.0-20190502131153-809d4375e1fb",
+        "depth": 1,
+        "osv_ids": [
+          "GHSA-8r27-mm5g-38ww",
+          "GO-2026-6905"
+        ],
+        "repo": "github.com/blakesmith/ar",
+        "repo_status": "ok",
+        "scorecard": 2.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/bmatcuk/doublestar/v4",
+        "version": "v4.10.7",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/bmatcuk/doublestar",
+        "repo_status": "ok",
+        "scorecard": 3.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/cespare/xxhash/v2",
+        "version": "v2.3.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/cespare/xxhash",
+        "repo_status": "ok",
+        "scorecard": 3
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/bubbles",
+        "version": "v1.0.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/bubbles",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/bubbletea",
+        "version": "v1.3.10",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/bubbletea",
+        "repo_status": "ok",
+        "scorecard": 5.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/lipgloss",
+        "version": "v1.1.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/lipgloss",
+        "repo_status": "ok",
+        "scorecard": 5.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/dave/jennifer",
+        "version": "v1.7.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/dave/jennifer",
+        "repo_status": "ok",
+        "scorecard": 2.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/deitch/magic",
+        "version": "v1.0.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/deitch/magic",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/diskfs/go-diskfs",
+        "version": "v1.9.4",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/diskfs/go-diskfs",
+        "repo_status": "ok",
+        "scorecard": 5.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/distribution/reference",
+        "version": "v0.6.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/distribution/reference",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/dustin/go-humanize",
+        "version": "v1.1.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/dustin/go-humanize",
+        "repo_status": "ok",
+        "scorecard": 6.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/elliotchance/phpserialize",
+        "version": "v1.4.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/elliotchance/phpserialize",
+        "repo_status": "ok",
+        "scorecard": 2.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/facebookincubator/nvdtools",
+        "version": "v0.1.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/facebookincubator/nvdtools",
+        "repo_status": "ok",
+        "scorecard": 4.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/gkampitakis/go-snaps",
+        "version": "v0.5.26",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/gkampitakis/go-snaps",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-git/go-billy/v5",
+        "version": "v5.9.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/go-git/go-billy",
+        "repo_status": "ok",
+        "scorecard": 8.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-git/go-git/v5",
+        "version": "v5.19.3",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/go-git/go-git",
+        "repo_status": "ok",
+        "scorecard": 9.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-test/deep",
+        "version": "v1.1.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/go-test/deep",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-viper/mapstructure/v2",
+        "version": "v2.5.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/go-viper/mapstructure",
+        "repo_status": "ok",
+        "scorecard": 5.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/goccy/go-yaml",
+        "version": "v1.19.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/goccy/go-yaml",
+        "repo_status": "ok",
+        "scorecard": 4.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/gohugoio/hashstructure",
+        "version": "v0.6.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/gohugoio/hashstructure",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/go-cmp",
+        "version": "v0.7.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/go-cmp",
+        "repo_status": "ok",
+        "scorecard": 7.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/go-containerregistry",
+        "version": "v0.22.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/go-containerregistry",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/licensecheck",
+        "version": "v0.3.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/licensecheck",
+        "repo_status": "ok",
+        "scorecard": 5.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/uuid",
+        "version": "v1.6.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/uuid",
+        "repo_status": "ok",
+        "scorecard": 6.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/gookit/color",
+        "version": "v1.6.3",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/gookit/color",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/gpustack/gguf-parser-go",
+        "version": "v0.28.4",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/gpustack/gguf-parser-go",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/go-cleanhttp",
+        "version": "v0.5.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/go-cleanhttp",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/go-getter",
+        "version": "v1.8.10",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/go-getter",
+        "repo_status": "ok",
+        "scorecard": 6.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/go-multierror",
+        "version": "v1.1.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/go-multierror",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/hcl/v2",
+        "version": "v2.25.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/hcl",
+        "repo_status": "ok",
+        "scorecard": 7.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/iancoleman/strcase",
+        "version": "v0.3.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/iancoleman/strcase",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/invopop/jsonschema",
+        "version": "v0.14.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/invopop/jsonschema",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/jedib0t/go-pretty/v6",
+        "version": "v6.9.3",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/jedib0t/go-pretty",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/jinzhu/copier",
+        "version": "v0.4.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/jinzhu/copier",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/kastenhq/goversion",
+        "version": "v0.0.0-20230811215019-93b2f8823953",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/kastenhq/goversion",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/klauspost/compress",
+        "version": "v1.20.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/klauspost/compress",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/magiconair/properties",
+        "version": "v1.18.13",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/magiconair/properties",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/mholt/archives",
+        "version": "v0.1.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/mholt/archives",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/sys/mountinfo",
+        "version": "v0.7.3",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/moby/sys",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/nix-community/go-nix",
+        "version": "v0.0.0-20250101154619-4bdde671e0a1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/nix-community/go-nix",
+        "repo_status": "ok",
+        "scorecard": 5
+      },
+      {
+        "system": "go",
+        "name": "github.com/olekukonko/tablewriter",
+        "version": "v1.1.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/olekukonko/tablewriter",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/opencontainers/go-digest",
+        "version": "v1.0.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/opencontainers/go-digest",
+        "repo_status": "ok",
+        "scorecard": 7.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/pb33f/ordered-map/v2",
+        "version": "v2.3.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pb33f/ordered-map",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/pelletier/go-toml",
+        "version": "v1.9.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pelletier/go-toml",
+        "repo_status": "ok",
+        "scorecard": 5.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/quasilyte/go-ruleguard/dsl",
+        "version": "v0.3.23",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/quasilyte/go-ruleguard",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/rust-secure-code/go-rustaudit",
+        "version": "v0.0.0-20250226111315-e20ec32e963c",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/rust-secure-code/go-rustaudit",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/saintfish/chardet",
+        "version": "v0.0.0-20230101081208-5e3ef4b5456d",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/saintfish/chardet",
+        "repo_status": "ok",
+        "scorecard": 1.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/sanity-io/litter",
+        "version": "v1.5.8",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/sanity-io/litter",
+        "repo_status": "ok",
+        "scorecard": 4.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/sassoftware/go-rpmutils",
+        "version": "v0.4.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/sassoftware/go-rpmutils",
+        "repo_status": "ok",
+        "scorecard": 4.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/scylladb/go-set",
+        "version": "v1.0.3-0.20200225121959-cc7b2070d91e",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/scylladb/go-set",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/sergi/go-diff",
+        "version": "v1.4.5",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/sergi/go-diff",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/spdx/gordf",
+        "version": "v0.0.0-20201111095634-7098f93598fb",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/spdx/gordf",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/spdx/tools-golang",
+        "version": "v0.6.0-rc4",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/spdx/tools-golang",
+        "repo_status": "ok",
+        "scorecard": 5.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/spf13/afero",
+        "version": "v1.15.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/spf13/afero",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/spf13/cobra",
+        "version": "v1.10.2",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/spf13/cobra",
+        "repo_status": "ok",
+        "scorecard": 6.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/stretchr/testify",
+        "version": "v1.12.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/stretchr/testify",
+        "repo_status": "ok",
+        "scorecard": 6.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/tailscale/hujson",
+        "version": "v0.0.0-20260302212456-ecc657c15afd",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/tailscale/hujson",
+        "repo_status": "ok",
+        "scorecard": 6
+      },
+      {
+        "system": "go",
+        "name": "github.com/ulikunitz/xz",
+        "version": "v0.5.17",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/ulikunitz/xz",
+        "repo_status": "ok",
+        "scorecard": 5.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/vbatts/go-mtree",
+        "version": "v0.7.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/vbatts/go-mtree",
+        "repo_status": "ok",
+        "scorecard": 5
+      },
+      {
+        "system": "go",
+        "name": "github.com/vifraa/gopom",
+        "version": "v1.0.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/vifraa/gopom",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/wagoodman/go-partybus",
+        "version": "v0.0.0-20230516145632-8ccac152c651",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/wagoodman/go-partybus",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/wagoodman/go-progress",
+        "version": "v0.0.0-20260303201901-10176f79b2c0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/wagoodman/go-progress",
+        "repo_status": "ok",
+        "scorecard": 2.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/xeipuuv/gojsonschema",
+        "version": "v1.2.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/xeipuuv/gojsonschema",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/zyedidia/generic",
+        "version": "v1.2.2-0.20230320175451-4410d2372cb1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/zyedidia/generic",
+        "repo_status": "ok",
+        "scorecard": 4.1
+      },
+      {
+        "system": "go",
+        "name": "go.uber.org/goleak",
+        "version": "v1.3.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/uber-go/goleak",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "go",
+        "name": "go.yaml.in/yaml/v3",
+        "version": "v3.0.6",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/yaml/go-yaml",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/exp",
+        "version": "v0.0.0-20260410095643-746e56fc9e2f",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/mod",
+        "version": "v0.43.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/net",
+        "version": "v0.63.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/sys",
+        "version": "v0.50.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/time",
+        "version": "v0.16.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/tools",
+        "version": "v0.53.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "howett.net/plist",
+        "version": "v1.0.1",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/dhowett/go-plist",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "modernc.org/sqlite",
+        "version": "v1.63.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "gitlab.com/cznic/sqlite",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/github/go-spdx/v2",
+        "version": "v2.8.0",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/github/go-spdx",
+        "repo_status": "ok",
+        "scorecard": 6.9
+      },
+      {
+        "system": "go",
+        "name": "cel.dev/expr",
+        "version": "v0.25.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cel-expr/cel-spec",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go",
+        "version": "v0.123.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/auth",
+        "version": "v0.23.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/auth/oauth2adapt",
+        "version": "v0.2.8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/compute/metadata",
+        "version": "v0.9.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/iam",
+        "version": "v1.12.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/monitoring",
+        "version": "v1.30.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cloud.google.com/go/storage",
+        "version": "v1.68.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-cloud-go",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "cyphar.com/go-pathrs",
+        "version": "v0.2.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cyphar/libpathrs",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "dario.cat/mergo",
+        "version": "v1.0.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/imdario/mergo",
+        "repo_status": "ok",
+        "scorecard": 6.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/DataDog/zstd",
+        "version": "v1.5.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/datadog/zstd",
+        "repo_status": "ok",
+        "scorecard": 5.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
+        "version": "v1.34.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googlecloudplatform/opentelemetry-operations-go",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
+        "version": "v0.57.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googlecloudplatform/opentelemetry-operations-go",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
+        "version": "v0.57.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googlecloudplatform/opentelemetry-operations-go",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/Masterminds/goutils",
+        "version": "v1.1.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/masterminds/goutils",
+        "repo_status": "ok",
+        "scorecard": 2.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/Microsoft/go-winio",
+        "version": "v0.6.3-0.20260930231756-f19d9717deb0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/microsoft/go-winio",
+        "repo_status": "ok",
+        "scorecard": 5.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/Microsoft/hcsshim",
+        "version": "v0.15.0-rc.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/microsoft/hcsshim",
+        "repo_status": "ok",
+        "scorecard": 5.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/ProtonMail/go-crypto",
+        "version": "v1.5.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/protonmail/go-crypto",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/STARRY-S/zip",
+        "version": "v0.2.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/starry-s/zip",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/VividCortex/ewma",
+        "version": "v1.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/vividcortex/ewma",
+        "repo_status": "ok",
+        "scorecard": 3.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/agext/levenshtein",
+        "version": "v1.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/agext/levenshtein",
+        "repo_status": "ok",
+        "scorecard": 1.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-lzo",
+        "version": "v0.1.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-lzo",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/anchore/go-struct-converter",
+        "version": "v0.2.0-rc2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/anchore/go-struct-converter",
+        "repo_status": "ok",
+        "scorecard": 7.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/andybalholm/brotli",
+        "version": "v1.2.8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/andybalholm/brotli",
+        "repo_status": "ok",
+        "scorecard": 2.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/apparentlymart/go-textseg/v15",
+        "version": "v15.0.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/apparentlymart/go-textseg",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/apparentlymart/go-textseg/v17",
+        "version": "v17.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/apparentlymart/go-textseg",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/aquasecurity/go-version",
+        "version": "v0.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aquasecurity/go-version",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/atotto/clipboard",
+        "version": "v0.1.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/atotto/clipboard",
+        "repo_status": "ok",
+        "scorecard": 2.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2",
+        "version": "v1.47.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
+        "version": "v1.7.20",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/config",
+        "version": "v1.33.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/credentials",
+        "version": "v1.20.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
+        "version": "v1.20.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
+        "version": "v1.5.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
+        "version": "v2.8.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
+        "version": "v1.5.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
+        "version": "v1.13.19",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
+        "version": "v1.11.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
+        "version": "v1.14.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
+        "version": "v1.20.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/s3",
+        "version": "v1.114.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/signin",
+        "version": "v1.10.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/sso",
+        "version": "v1.38.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
+        "version": "v1.43.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/aws-sdk-go-v2/service/sts",
+        "version": "v1.51.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/aws-sdk-go-v2",
+        "repo_status": "ok",
+        "scorecard": 6.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/aws/smithy-go",
+        "version": "v1.28.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aws/smithy-go",
+        "repo_status": "ok",
+        "scorecard": 7.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/aymanbagabas/go-osc52/v2",
+        "version": "v2.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/aymanbagabas/go-osc52",
+        "repo_status": "ok",
+        "scorecard": 2.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/bahlo/generic-list-go",
+        "version": "v0.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/bahlo/generic-list-go",
+        "repo_status": "ok",
+        "scorecard": 2.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/bgentry/go-netrc",
+        "version": "v0.0.0-20140422174119-9fd32a8b3d3d",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/bgentry/go-netrc",
+        "repo_status": "ok",
+        "scorecard": 1.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/bodgit/plumbing",
+        "version": "v1.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/bodgit/plumbing",
+        "repo_status": "ok",
+        "scorecard": 2.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/bodgit/sevenzip",
+        "version": "v1.6.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/bodgit/sevenzip",
+        "repo_status": "ok",
+        "scorecard": 7.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/bodgit/windows",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/bodgit/windows",
+        "repo_status": "ok",
+        "scorecard": 3.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/buger/jsonparser",
+        "version": "v1.1.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/buger/jsonparser",
+        "repo_status": "ok",
+        "scorecard": 4.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/colorprofile",
+        "version": "v0.4.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/colorprofile",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/harmonica",
+        "version": "v0.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/harmonica",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/x/ansi",
+        "version": "v0.11.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/x",
+        "repo_status": "ok",
+        "scorecard": 5.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/x/cellbuf",
+        "version": "v0.0.15",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/x",
+        "repo_status": "ok",
+        "scorecard": 5.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/charmbracelet/x/term",
+        "version": "v0.2.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/charmbracelet/x",
+        "repo_status": "ok",
+        "scorecard": 5.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/clipperhouse/displaywidth",
+        "version": "v0.11.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/clipperhouse/displaywidth",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/clipperhouse/uax29/v2",
+        "version": "v2.7.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/clipperhouse/uax29",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/cloudflare/circl",
+        "version": "v1.6.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cloudflare/circl",
+        "repo_status": "ok",
+        "scorecard": 7.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/cncf/xds/go",
+        "version": "v0.0.0-20260202195803-dba9d589def2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cncf/xds",
+        "repo_status": "ok",
+        "scorecard": 4.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/cgroups/v3",
+        "version": "v3.1.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/cgroups",
+        "repo_status": "ok",
+        "scorecard": 5.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/containerd/api",
+        "version": "v1.12.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/containerd",
+        "repo_status": "ok",
+        "scorecard": 9.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/containerd/v2",
+        "version": "v2.4.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/containerd",
+        "repo_status": "ok",
+        "scorecard": 9.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/continuity",
+        "version": "v0.5.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/continuity",
+        "repo_status": "ok",
+        "scorecard": 8.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/errdefs",
+        "version": "v1.0.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/errdefs",
+        "repo_status": "ok",
+        "scorecard": 6.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/errdefs/pkg",
+        "version": "v0.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/errdefs",
+        "repo_status": "ok",
+        "scorecard": 6.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/fifo",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/fifo",
+        "repo_status": "ok",
+        "scorecard": 4.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/log",
+        "version": "v0.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/log",
+        "repo_status": "ok",
+        "scorecard": 8
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/log/otel",
+        "version": "v0.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/log",
+        "repo_status": "ok",
+        "scorecard": 8
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/platforms",
+        "version": "v1.0.0-rc.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/platforms",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/plugin",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/plugin",
+        "repo_status": "ok",
+        "scorecard": 6.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/stargz-snapshotter/estargz",
+        "version": "v0.19.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/stargz-snapshotter",
+        "repo_status": "ok",
+        "scorecard": 5.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/ttrpc",
+        "version": "v1.2.9",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/ttrpc",
+        "repo_status": "ok",
+        "scorecard": 7.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/containerd/typeurl/v2",
+        "version": "v2.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containerd/typeurl",
+        "repo_status": "ok",
+        "scorecard": 7
+      },
+      {
+        "system": "go",
+        "name": "github.com/containers/libtrust",
+        "version": "v0.0.0-20230121012942-c1716e8a8d01",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containers/libtrust",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/containers/ocicrypt",
+        "version": "v1.3.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/containers/ocicrypt",
+        "repo_status": "ok",
+        "scorecard": 5.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/cyberphone/json-canonicalization",
+        "version": "v0.0.0-20241213102144-19d51d7fe467",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cyberphone/json-canonicalization",
+        "repo_status": "ok",
+        "scorecard": 1.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/cyphar/filepath-securejoin",
+        "version": "v0.7.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/cyphar/filepath-securejoin",
+        "repo_status": "ok",
+        "scorecard": 3.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/docker/cli",
+        "version": "v29.9.3+incompatible",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/docker/cli",
+        "repo_status": "ok",
+        "scorecard": 8.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/docker/docker-credential-helpers",
+        "version": "v0.9.10",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/docker/docker-credential-helpers",
+        "repo_status": "ok",
+        "scorecard": 7.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/docker/go-connections",
+        "version": "v0.8.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/docker/go-connections",
+        "repo_status": "ok",
+        "scorecard": 8.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/docker/go-units",
+        "version": "v0.5.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/docker/go-units",
+        "repo_status": "ok",
+        "scorecard": 6.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/dsnet/compress",
+        "version": "v0.0.2-0.20230904184137-39efe44ab707",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/dsnet/compress",
+        "repo_status": "ok",
+        "scorecard": 2.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/emirpasic/gods",
+        "version": "v1.18.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/emirpasic/gods",
+        "repo_status": "ok",
+        "scorecard": 4.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/envoyproxy/go-control-plane/envoy",
+        "version": "v1.37.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/envoyproxy/go-control-plane",
+        "repo_status": "ok",
+        "scorecard": 6.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/envoyproxy/protoc-gen-validate",
+        "version": "v1.3.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/envoyproxy/protoc-gen-validate",
+        "repo_status": "ok",
+        "scorecard": 4.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/erikgeiser/coninput",
+        "version": "v0.0.0-20211004153227-1c3628e74d0f",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/erikgeiser/coninput",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/fatih/color",
+        "version": "v1.19.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/fatih/color",
+        "repo_status": "ok",
+        "scorecard": 5.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/felixge/fgprof",
+        "version": "v0.9.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/felixge/fgprof",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/felixge/httpsnoop",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/felixge/httpsnoop",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/fsnotify/fsnotify",
+        "version": "v1.10.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/fsnotify/fsnotify",
+        "repo_status": "ok",
+        "scorecard": 4.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/gabriel-vasile/mimetype",
+        "version": "v1.4.16",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/gabriel-vasile/mimetype",
+        "repo_status": "ok",
+        "scorecard": 8.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/gkampitakis/ciinfo",
+        "version": "v0.3.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/gkampitakis/ciinfo",
+        "repo_status": "ok",
+        "scorecard": 3.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-git/gcfg",
+        "version": "v1.5.1-0.20230307220236-3a3c6141e376",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go-git/gcfg",
+        "repo_status": "ok",
+        "scorecard": 6.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-jose/go-jose/v4",
+        "version": "v4.1.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go-jose/go-jose",
+        "repo_status": "ok",
+        "scorecard": 6.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-logr/logr",
+        "version": "v1.4.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go-logr/logr",
+        "repo_status": "ok",
+        "scorecard": 7.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-logr/stdr",
+        "version": "v1.2.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go-logr/stdr",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/go-restruct/restruct",
+        "version": "v1.2.0-alpha",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go-restruct/restruct",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/golang/groupcache",
+        "version": "v0.0.0-20241129210726-2c02b8208cf8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/golang/groupcache",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/go-intervals",
+        "version": "v0.0.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/google/go-intervals",
+        "repo_status": "ok",
+        "scorecard": 3
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/pprof",
+        "version": "v0.0.0-20261016150608-1facf8f91b50",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/google/pprof",
+        "repo_status": "ok",
+        "scorecard": 8.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/google/s2a-go",
+        "version": "v0.1.10",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/google/s2a-go",
+        "repo_status": "ok",
+        "scorecard": 4.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/googleapis/enterprise-certificate-proxy",
+        "version": "v0.3.22",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/enterprise-certificate-proxy",
+        "repo_status": "ok",
+        "scorecard": 7.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/googleapis/gax-go/v2",
+        "version": "v2.24.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/gax-go",
+        "repo_status": "ok",
+        "scorecard": 7.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/aws-sdk-go-base/v2",
+        "version": "v2.0.0-beta.74",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/aws-sdk-go-base",
+        "repo_status": "ok",
+        "scorecard": 7.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/errwrap",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/errwrap",
+        "repo_status": "ok",
+        "scorecard": 6.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/go-version",
+        "version": "v1.9.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/go-version",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/hashicorp/golang-lru/v2",
+        "version": "v2.0.7",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/hashicorp/golang-lru",
+        "repo_status": "ok",
+        "scorecard": 6.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/henvic/httpretty",
+        "version": "v0.1.4",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/henvic/httpretty",
+        "repo_status": "ok",
+        "scorecard": 5.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/huandu/xstrings",
+        "version": "v1.5.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/huandu/xstrings",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/inconshreveable/mousetrap",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/inconshreveable/mousetrap",
+        "repo_status": "ok",
+        "scorecard": 2.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/jbenet/go-context",
+        "version": "v0.0.0-20150711004518-d14ea06fba99",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/jbenet/go-context",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/json-iterator/go",
+        "version": "v1.1.12",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/json-iterator/go",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/kevinburke/ssh_config",
+        "version": "v1.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/kevinburke/ssh_config",
+        "repo_status": "ok",
+        "scorecard": 7
+      },
+      {
+        "system": "go",
+        "name": "github.com/klauspost/pgzip",
+        "version": "v1.2.7",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/klauspost/pgzip",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/kr/pretty",
+        "version": "v0.3.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/kr/pretty",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/kr/text",
+        "version": "v0.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/kr/text",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/lucasb-eyer/go-colorful",
+        "version": "v1.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/lucasb-eyer/go-colorful",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/maruel/natural",
+        "version": "v1.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/maruel/natural",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/mattn/go-colorable",
+        "version": "v0.1.14",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mattn/go-colorable",
+        "repo_status": "ok",
+        "scorecard": 3.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/mattn/go-isatty",
+        "version": "v0.0.24",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mattn/go-isatty",
+        "repo_status": "ok",
+        "scorecard": 4.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/mattn/go-localereader",
+        "version": "v0.0.2-0.20220822084749-2491eb6c1c75",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mattn/go-localereader",
+        "repo_status": "ok",
+        "scorecard": 2.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/mattn/go-runewidth",
+        "version": "v0.0.31",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mattn/go-runewidth",
+        "repo_status": "ok",
+        "scorecard": 4.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/mattn/go-sqlite3",
+        "version": "v1.14.52",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mattn/go-sqlite3",
+        "repo_status": "ok",
+        "scorecard": 5.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/mgutz/ansi",
+        "version": "v0.0.0-20200706080929-d51e80ef957d",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mgutz/ansi",
+        "repo_status": "ok",
+        "scorecard": 2.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/miekg/pkcs11",
+        "version": "v1.1.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/miekg/pkcs11",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/mikelolasagasti/xz",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mikelolasagasti/xz",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/minio/minlz",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/minio/minlz",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/mistifyio/go-zfs/v4",
+        "version": "v4.0.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mistifyio/go-zfs",
+        "repo_status": "ok",
+        "scorecard": 4.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/mitchellh/copystructure",
+        "version": "v1.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mitchellh/copystructure",
+        "repo_status": "ok",
+        "scorecard": 3.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/mitchellh/go-homedir",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mitchellh/go-homedir",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/mitchellh/go-wordwrap",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mitchellh/go-wordwrap",
+        "repo_status": "ok",
+        "scorecard": 2.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/mitchellh/reflectwalk",
+        "version": "v1.0.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/mitchellh/reflectwalk",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/docker-image-spec",
+        "version": "v1.3.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/docker-image-spec",
+        "repo_status": "ok",
+        "scorecard": 2.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/locker",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/locker",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/moby/api",
+        "version": "v1.56.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/moby",
+        "repo_status": "ok",
+        "scorecard": 9.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/moby/client",
+        "version": "v0.6.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/moby",
+        "repo_status": "ok",
+        "scorecard": 9.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/sys/capability",
+        "version": "v0.4.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/sys",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/sys/signal",
+        "version": "v0.7.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/sys",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/sys/user",
+        "version": "v0.4.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/sys",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/moby/sys/userns",
+        "version": "v0.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/moby/sys",
+        "repo_status": "ok",
+        "scorecard": 6.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/modern-go/concurrent",
+        "version": "v0.0.0-20180306012644-bacd9c7ef1dd",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/modern-go/concurrent",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/modern-go/reflect2",
+        "version": "v1.0.3-0.20250322232337-35a7c28c31ee",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/modern-go/reflect2",
+        "repo_status": "ok",
+        "scorecard": 2.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/muesli/ansi",
+        "version": "v0.0.0-20230316100256-276c6243b2f6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/muesli/ansi",
+        "repo_status": "ok",
+        "scorecard": 2.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/muesli/cancelreader",
+        "version": "v0.2.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/muesli/cancelreader",
+        "repo_status": "ok",
+        "scorecard": 3.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/muesli/termenv",
+        "version": "v0.16.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/muesli/termenv",
+        "repo_status": "ok",
+        "scorecard": 3.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/ncruces/go-strftime",
+        "version": "v1.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/ncruces/go-strftime",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/nwaples/rardecode/v2",
+        "version": "v2.4.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/nwaples/rardecode",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/olekukonko/cat",
+        "version": "v0.0.0-20250911104152-50322a0618f6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/olekukonko/cat",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/olekukonko/errors",
+        "version": "v1.2.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/olekukonko/errors",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/olekukonko/ll",
+        "version": "v0.1.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/olekukonko/ll",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/opencontainers/image-spec",
+        "version": "v1.1.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/opencontainers/image-spec",
+        "repo_status": "ok",
+        "scorecard": 6
+      },
+      {
+        "system": "go",
+        "name": "github.com/opencontainers/runtime-spec",
+        "version": "v1.3.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/opencontainers/runtime-spec",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/opencontainers/selinux",
+        "version": "v1.15.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/opencontainers/selinux",
+        "repo_status": "ok",
+        "scorecard": 5.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/pb33f/go-yaml",
+        "version": "v0.1.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pb33f/go-yaml",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/pborman/indent",
+        "version": "v1.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pborman/indent",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/pelletier/go-toml/v2",
+        "version": "v2.4.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pelletier/go-toml",
+        "repo_status": "ok",
+        "scorecard": 5.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/pierrec/lz4/v4",
+        "version": "v4.1.26",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pierrec/lz4",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/piprate/json-gold",
+        "version": "v0.7.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/piprate/json-gold",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/pjbgf/sha1cd",
+        "version": "v0.7.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pjbgf/sha1cd",
+        "repo_status": "ok",
+        "scorecard": 7.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/pkg/errors",
+        "version": "v0.9.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pkg/errors",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/pkg/profile",
+        "version": "v1.7.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pkg/profile",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/pkg/xattr",
+        "version": "v0.4.12",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pkg/xattr",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/planetscale/vtprotobuf",
+        "version": "v0.6.1-0.20240319094008-0393e58bdf10",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/planetscale/vtprotobuf",
+        "repo_status": "ok",
+        "scorecard": 5
+      },
+      {
+        "system": "go",
+        "name": "github.com/pquerna/cachecontrol",
+        "version": "v0.0.0-20180517163645-1555304b9b35",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/pquerna/cachecontrol",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/proglottis/gpgme",
+        "version": "v0.1.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/proglottis/gpgme",
+        "repo_status": "ok",
+        "scorecard": 3.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/remyoudompheng/bigfft",
+        "version": "v0.0.0-20230129092748-24d4a6f8daec",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/remyoudompheng/bigfft",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/rivo/uniseg",
+        "version": "v0.4.7",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/rivo/uniseg",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/rogpeppe/go-internal",
+        "version": "v1.14.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/rogpeppe/go-internal",
+        "repo_status": "ok",
+        "scorecard": 4.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/sagikazarmark/locafero",
+        "version": "v0.11.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sagikazarmark/locafero",
+        "repo_status": "ok",
+        "scorecard": 7.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/sahilm/fuzzy",
+        "version": "v0.1.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sahilm/fuzzy",
+        "repo_status": "ok",
+        "scorecard": 4
+      },
+      {
+        "system": "go",
+        "name": "github.com/secure-systems-lab/go-securesystemslib",
+        "version": "v0.11.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/secure-systems-lab/go-securesystemslib",
+        "repo_status": "ok",
+        "scorecard": 6
+      },
+      {
+        "system": "go",
+        "name": "github.com/shopspring/decimal",
+        "version": "v1.4.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/shopspring/decimal",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/sigstore/fulcio",
+        "version": "v1.8.8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sigstore/fulcio",
+        "repo_status": "ok",
+        "scorecard": 7.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/sigstore/protobuf-specs",
+        "version": "v0.5.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sigstore/protobuf-specs",
+        "repo_status": "ok",
+        "scorecard": 8.7
+      },
+      {
+        "system": "go",
+        "name": "github.com/sigstore/sigstore",
+        "version": "v1.10.11",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sigstore/sigstore",
+        "repo_status": "ok",
+        "scorecard": 9.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/sirupsen/logrus",
+        "version": "v1.10.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sirupsen/logrus",
+        "repo_status": "ok",
+        "scorecard": 5.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/skeema/knownhosts",
+        "version": "v1.3.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/skeema/knownhosts",
+        "repo_status": "ok",
+        "scorecard": 3
+      },
+      {
+        "system": "go",
+        "name": "github.com/smallnest/ringbuffer",
+        "version": "v0.0.0-20241116012123-461381446e3d",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/smallnest/ringbuffer",
+        "repo_status": "ok",
+        "scorecard": 3.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/smallstep/pkcs7",
+        "version": "v0.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/smallstep/pkcs7",
+        "repo_status": "ok",
+        "scorecard": 5.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/sorairolake/lzip-go",
+        "version": "v0.3.8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sorairolake/lzip-go",
+        "repo_status": "ok",
+        "scorecard": 3.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/sourcegraph/conc",
+        "version": "v0.3.1-0.20240121214520-5f936abd7ae8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sourcegraph/conc",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/spf13/cast",
+        "version": "v1.10.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/spf13/cast",
+        "repo_status": "ok",
+        "scorecard": 4.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/spf13/pflag",
+        "version": "v1.0.10",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/spf13/pflag",
+        "repo_status": "ok",
+        "scorecard": 6.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/spf13/viper",
+        "version": "v1.21.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/spf13/viper",
+        "repo_status": "ok",
+        "scorecard": 4.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/spiffe/go-spiffe/v2",
+        "version": "v2.8.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/spiffe/go-spiffe",
+        "repo_status": "ok",
+        "scorecard": 5.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/stefanberger/go-pkcs11uri",
+        "version": "v0.0.0-20230803200340-78284954bff6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/stefanberger/go-pkcs11uri",
+        "repo_status": "ok",
+        "scorecard": 2.4
+      },
+      {
+        "system": "go",
+        "name": "github.com/stretchr/objx",
+        "version": "v0.5.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/stretchr/objx",
+        "repo_status": "ok",
+        "scorecard": 3.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/subosito/gotenv",
+        "version": "v1.6.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/subosito/gotenv",
+        "repo_status": "ok",
+        "scorecard": 4.2
+      },
+      {
+        "system": "go",
+        "name": "github.com/sylabs/sif/v2",
+        "version": "v2.24.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sylabs/sif",
+        "repo_status": "ok",
+        "scorecard": 5.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/sylabs/squashfs",
+        "version": "v1.0.6",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/sylabs/squashfs",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/tchap/go-patricia/v2",
+        "version": "v2.3.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/tchap/go-patricia",
+        "repo_status": "ok",
+        "scorecard": 2.5
+      },
+      {
+        "system": "go",
+        "name": "github.com/therootcompany/xz",
+        "version": "v1.0.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/therootcompany/xz",
+        "repo_status": "ok",
+        "scorecard": 3
+      },
+      {
+        "system": "go",
+        "name": "github.com/tidwall/gjson",
+        "version": "v1.19.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/tidwall/gjson",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/tidwall/match",
+        "version": "v1.1.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/tidwall/match",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/tidwall/pretty",
+        "version": "v1.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/tidwall/pretty",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/tidwall/sjson",
+        "version": "v1.2.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/tidwall/sjson",
+        "repo_status": "ok",
+        "scorecard": 2.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/varlink/go",
+        "version": "v0.4.1-0.20261015173642-c935be0c53f7",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/varlink/go",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/vbatts/tar-split",
+        "version": "v0.12.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/vbatts/tar-split",
+        "repo_status": "ok",
+        "scorecard": 3.3
+      },
+      {
+        "system": "go",
+        "name": "github.com/vbauerster/cupwriter",
+        "version": "v0.0.5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/vbauerster/cupwriter",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "github.com/vbauerster/mpb/v8",
+        "version": "v8.16.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/vbauerster/mpb",
+        "repo_status": "ok",
+        "scorecard": 4.8
+      },
+      {
+        "system": "go",
+        "name": "github.com/xanzy/ssh-agent",
+        "version": "v0.3.3",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/xanzy/ssh-agent",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/xeipuuv/gojsonpointer",
+        "version": "v0.0.0-20190905194746-02993c407bfb",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/xeipuuv/gojsonpointer",
+        "repo_status": "ok",
+        "scorecard": 2.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/xeipuuv/gojsonreference",
+        "version": "v0.0.0-20180127040603-bd5ef7bd5415",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/xeipuuv/gojsonreference",
+        "repo_status": "ok",
+        "scorecard": 2.1
+      },
+      {
+        "system": "go",
+        "name": "github.com/xi2/xz",
+        "version": "v0.0.0-20171230120015-48954b6210f8",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/xi2/xz",
+        "repo_status": "ok",
+        "scorecard": 1.9
+      },
+      {
+        "system": "go",
+        "name": "github.com/xo/terminfo",
+        "version": "v0.0.0-20220910002029-abceb7e1c41e",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/xo/terminfo",
+        "repo_status": "ok",
+        "scorecard": 2
+      },
+      {
+        "system": "go",
+        "name": "github.com/youmark/pkcs8",
+        "version": "v0.0.0-20240726163527-a2c0da244d78",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/youmark/pkcs8",
+        "repo_status": "ok",
+        "scorecard": 3.6
+      },
+      {
+        "system": "go",
+        "name": "github.com/zclconf/go-cty",
+        "version": "v1.19.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/zclconf/go-cty",
+        "repo_status": "ok",
+        "scorecard": 3.4
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/auto/sdk",
+        "version": "v1.2.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go-instrumentation",
+        "repo_status": "ok",
+        "scorecard": 8.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/contrib/detectors/gcp",
+        "version": "v1.44.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go-contrib",
+        "repo_status": "ok",
+        "scorecard": 8.9
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
+        "version": "v0.71.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go-contrib",
+        "repo_status": "ok",
+        "scorecard": 8.9
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
+        "version": "v0.71.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go-contrib",
+        "repo_status": "ok",
+        "scorecard": 8.9
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel/log",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel/metric",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel/sdk",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel/sdk/metric",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.opentelemetry.io/otel/trace",
+        "version": "v1.47.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/open-telemetry/opentelemetry-go",
+        "repo_status": "ok",
+        "scorecard": 9.2
+      },
+      {
+        "system": "go",
+        "name": "go.podman.io/image/v5",
+        "version": "v5.42.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/podman-container-tools/container-libs",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "go.podman.io/storage",
+        "version": "v1.65.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/podman-container-tools/container-libs",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "go4.org",
+        "version": "v0.0.0-20230225012048-214862532bf5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/go4org/go4",
+        "repo_status": "ok",
+        "scorecard": 2.7
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/crypto",
+        "version": "v0.59.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/oauth2",
+        "version": "v0.37.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/sync",
+        "version": "v0.25.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/term",
+        "version": "v0.48.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/text",
+        "version": "v0.44.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "golang.org/x/xerrors",
+        "version": "v0.0.0-20231012003039-104605ab7028",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "gonum.org/v1/gonum",
+        "version": "v0.17.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/gonum/gonum",
+        "repo_status": "ok",
+        "scorecard": 5.3
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/api",
+        "version": "v0.299.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/google-api-go-client",
+        "repo_status": "ok",
+        "scorecard": 7.1
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/genproto",
+        "version": "v0.0.0-20260715232425-e75dac1f907d",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/go-genproto",
+        "repo_status": "ok",
+        "scorecard": 8.1
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/genproto/googleapis/api",
+        "version": "v0.0.0-20260825221802-da73d73af1c5",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/go-genproto",
+        "repo_status": "ok",
+        "scorecard": 8.1
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/genproto/googleapis/rpc",
+        "version": "v0.0.0-20260921155816-b14227669459",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/googleapis/go-genproto",
+        "repo_status": "ok",
+        "scorecard": 8.1
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/grpc",
+        "version": "v1.84.0",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/grpc/grpc-go",
+        "repo_status": "ok",
+        "scorecard": 8.5
+      },
+      {
+        "system": "go",
+        "name": "google.golang.org/protobuf",
+        "version": "v1.36.12",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "gopkg.in/warnings.v0",
+        "version": "v0.1.2",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": null,
+        "repo_status": "unknown",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "modernc.org/libc",
+        "version": "v1.80.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "gitlab.com/cznic/libc",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "modernc.org/mathutil",
+        "version": "v1.7.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "gitlab.com/cznic/mathutil",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "go",
+        "name": "modernc.org/memory",
+        "version": "v1.12.1",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "gitlab.com/cznic/memory",
+        "repo_status": "ok",
+        "scorecard": null
+      }
+    ]
+  }
+}

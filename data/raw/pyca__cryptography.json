@@ -1,0 +1,64 @@
+{
+  "ecosystem": "pypi",
+  "repo": "pyca/cryptography",
+  "package": "cryptography",
+  "syft": {
+    "sbom_path": "data/sboms/pyca__cryptography.cdx.json",
+    "total_components": 243,
+    "unique_purls": 164,
+    "missing_purl_count": 47,
+    "missing_purl_pct": 19.34,
+    "osv_raw_hits": 94,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 6,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "51.0.1",
+    "root_scorecard": 8.3,
+    "descendant_count": 2,
+    "scored_descendants": 2,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "pypi",
+        "name": "cryptography",
+        "version": "51.0.1",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/pyca/cryptography",
+        "repo_status": "ok",
+        "scorecard": 8.3
+      },
+      {
+        "system": "pypi",
+        "name": "cffi",
+        "version": "2.1.1",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/python-cffi/cffi",
+        "repo_status": "ok",
+        "scorecard": 5.1
+      },
+      {
+        "system": "pypi",
+        "name": "pycparser",
+        "version": "3.12.0",
+        "relation": "INDIRECT",
+        "depth": 2,
+        "osv_ids": [],
+        "repo": "github.com/eliben/pycparser",
+        "repo_status": "ok",
+        "scorecard": 5.9
+      }
+    ]
+  }
+}

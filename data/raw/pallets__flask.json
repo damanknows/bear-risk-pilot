@@ -1,0 +1,108 @@
+{
+  "ecosystem": "pypi",
+  "repo": "pallets/flask",
+  "package": "flask",
+  "syft": {
+    "sbom_path": "data/sboms/pallets__flask.cdx.json",
+    "total_components": 124,
+    "unique_purls": 109,
+    "missing_purl_count": 7,
+    "missing_purl_pct": 5.65,
+    "osv_raw_hits": 117,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 10,
+    "binary_flag_raw": true,
+    "binary_flag_third_party_only": true
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "3.1.3",
+    "root_scorecard": 7.1,
+    "descendant_count": 6,
+    "scored_descendants": 5,
+    "unknown_scorecard_count": 1,
+    "unknown_scorecard_pct": 16.67,
+    "low_score_lt5_count": 0,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "pypi",
+        "name": "flask",
+        "version": "3.1.3",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/pallets/flask",
+        "repo_status": "ok",
+        "scorecard": 7.1
+      },
+      {
+        "system": "pypi",
+        "name": "blinker",
+        "version": "1.9.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets-eco/blinker",
+        "repo_status": "ok",
+        "scorecard": null
+      },
+      {
+        "system": "pypi",
+        "name": "click",
+        "version": "8.5.1",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets/click",
+        "repo_status": "ok",
+        "scorecard": 7.4
+      },
+      {
+        "system": "pypi",
+        "name": "itsdangerous",
+        "version": "2.2.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets/itsdangerous",
+        "repo_status": "ok",
+        "scorecard": 5.4
+      },
+      {
+        "system": "pypi",
+        "name": "jinja2",
+        "version": "3.1.6",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets/jinja",
+        "repo_status": "ok",
+        "scorecard": 5.9
+      },
+      {
+        "system": "pypi",
+        "name": "markupsafe",
+        "version": "3.0.4",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets/markupsafe",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      },
+      {
+        "system": "pypi",
+        "name": "werkzeug",
+        "version": "3.1.9",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/pallets/werkzeug",
+        "repo_status": "ok",
+        "scorecard": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+# 1. Verify ingested package ecosystems (Go, PyPI, Maven)
+query IngestedPackages {
+  packages(pkgSpec: {}) {
+    type
+    namespaces {
+      namespace
+      names {
+        name
+      }
+    }
+  }
+}
+
+# 2. Trace transitive dependency edges (IsDependency)
+query IsDependencyEdges {
+  IsDependency(isDependencySpec: {}) {
+    package {
+      type
+      namespaces {
+        namespace
+        names {
+          name
+          versions {
+            version
+          }
+        }
+      }
+    }
+    dependencyPackage {
+      type
+      namespaces {
+        namespace
+        names {
+          name
+          versions {
+            version
+          }
+        }
+      }
+    }
+    justification
+  }
+}
+
+# 3. Inspect OSV vulnerability certifications (CertifyVuln) — check stdlib vs third-party
+query CertifyVulnOSV {
+  CertifyVuln(certifyVulnSpec: {}) {
+    package {
+      type
+      namespaces {
+        namespace
+        names {
+          name
+          versions {
+            version
+          }
+        }
+      }
+    }
+    vulnerability {
+      type
+      vulnerabilityIDs {
+        vulnerabilityID
+      }
+    }
+  }
+}
+
+# 4. Pull OpenSSF Scorecard nodes attached via HasSourceAt / deps.dev
+query Scorecards {
+  scorecards(scorecardSpec: {}) {
+    source {
+      type
+      namespaces {
+        namespace
+        names {
+          name
+        }
+      }
+    }
+    scorecard {
+      aggregateScore
+      scorecardVersion
+      timeScanned
+      checks {
+        check
+        score
+      }
+    }
+  }
+}

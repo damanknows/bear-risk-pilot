@@ -1,0 +1,97 @@
+{
+  "ecosystem": "maven",
+  "repo": "google/guava",
+  "package": "com.google.guava:guava",
+  "syft": {
+    "sbom_path": "data/sboms/google__guava.cdx.json",
+    "total_components": 51,
+    "unique_purls": 33,
+    "missing_purl_count": 17,
+    "missing_purl_pct": 33.33,
+    "osv_raw_hits": 0,
+    "osv_toolchain_hits": 0,
+    "osv_toolchain_pkgs": 0,
+    "osv_third_party_pkgs": 0,
+    "binary_flag_raw": false,
+    "binary_flag_third_party_only": false
+  },
+  "deps_dev": {
+    "status": "ok",
+    "version": "33.8.0-jre",
+    "root_scorecard": 8.4,
+    "descendant_count": 5,
+    "scored_descendants": 5,
+    "unknown_scorecard_count": 0,
+    "unknown_scorecard_pct": 0.0,
+    "low_score_lt5_count": 1,
+    "osv_matched_descendants": 0,
+    "nodes": [
+      {
+        "system": "maven",
+        "name": "com.google.guava:guava",
+        "version": "33.8.0-jre",
+        "relation": "SELF",
+        "depth": 0,
+        "osv_ids": [],
+        "repo": "github.com/google/guava",
+        "repo_status": "ok",
+        "scorecard": 8.4
+      },
+      {
+        "system": "maven",
+        "name": "com.google.errorprone:error_prone_annotations",
+        "version": "2.52.0",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/error-prone",
+        "repo_status": "ok",
+        "scorecard": 7.1
+      },
+      {
+        "system": "maven",
+        "name": "com.google.guava:failureaccess",
+        "version": "1.0.3",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/guava",
+        "repo_status": "ok",
+        "scorecard": 8.4
+      },
+      {
+        "system": "maven",
+        "name": "com.google.guava:listenablefuture",
+        "version": "9999.0-empty-to-avoid-conflict-with-guava",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/guava",
+        "repo_status": "ok",
+        "scorecard": 8.4
+      },
+      {
+        "system": "maven",
+        "name": "com.google.j2objc:j2objc-annotations",
+        "version": "3.1",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/google/j2objc",
+        "repo_status": "ok",
+        "scorecard": 4.7
+      },
+      {
+        "system": "maven",
+        "name": "org.jspecify:jspecify",
+        "version": "1.0.1",
+        "relation": "DIRECT",
+        "depth": 1,
+        "osv_ids": [],
+        "repo": "github.com/jspecify/jspecify",
+        "repo_status": "ok",
+        "scorecard": 5.6
+      }
+    ]
+  }
+}

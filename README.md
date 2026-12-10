@@ -1,6 +1,6 @@
 # bear-risk-pilot
 
-Empirical pre-mentorship research pilot for the **OpenSSF Working Group on Best-Practice Evaluation, Analysis, and Research (WG-BEAR)** — investigating how high-Scorecard open-source repositories inherit supply-chain risk across **Go, PyPI, npm, and Maven** using **Syft**, **deps.dev**, **OSV**, **OpenSSF Scorecard**, and local **GUAC v1.1.0**.
+Empirical pre-mentorship research pilot for the **OpenSSF BEAR (Belonging, Empowerment, Allyship, and Representation) Working Group** — investigating how high-Scorecard open-source repositories inherit supply-chain risk across **Go, PyPI, npm, and Maven** using **Syft**, **deps.dev**, **OSV**, **OpenSSF Scorecard**, and local **GUAC v1.1.0**.
 
 > **Scope note:** This repository is an independent exploratory proof-of-work built alongside reviewing `ossf/wg-bear` closed draft PR #30 (unreviewed exploratory prototype) and open PR #40 (`6c9c962`), with full offline replay enabled via cached raw datasets.
 

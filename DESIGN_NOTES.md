@@ -4,7 +4,7 @@ These design notes synthesize empirical observations from three sources complete
 
 1. **16-repository dual-ingestion benchmark** (`data/raw/*.json`) spanning Go, PyPI, npm, and Maven (`1,015` resolved graph descendants, `7,021` Syft SBOM components).
 2. **PostgreSQL-backed GUAC v1.1.0 ingestion & GraphQL verification** (`guac/outputs/`) across Go, PyPI, and Maven SBOMs.
-3. **Code and data audit of `ossf/wg-bear` PR #40 (`6c9c962`)** (building on closed unreviewed draft PR #30), with targeted edge-case review comments posted directly on PR #40.
+3. **Code and data audit of `ossf/wg-bear` PR #40 (`6c9c962`)** (building on closed unreviewed draft PR #30), aligned with related community investigations including `#56` / `guacsec/guac#3361` (GUAC CycloneDX entry-order & synthetic-root heuristic edges), `#71` / PR `#76` (resume-time retry of cached transient HTTP errors), and `#73` (depth truncation).
 
 ---
 
@@ -15,8 +15,8 @@ These design notes synthesize empirical observations from three sources complete
 * **Why `deps.dev` alone is insufficient:** `7 of 16` repositories (`43.75%`) returned `graph_unavailable` on their `isDefault` version—all 4 Go modules required `go.mod` fallback, and 3 (`fastapi`, `axios`, `junit5`) required falling back to an earlier stable release.
 * **Why repo-level Syft SBOMs cannot substitute for runtime graphs:**
   * **Dev/workspace pollution:** `colinhacks/zod` produced `1,299` Syft components (`48` third-party OSV-matched packages) despite having **`0` runtime descendants** on `deps.dev`. Conflating repository tooling with consumer-inherited dependencies produces severe false positives.
-  * **Silent PURL blind spots:** `1,045 of 7,021` Syft components (`14.88%`) lacked PURLs across the 16 repos (peaking at `33.33%` on `google/guava`, `30.43%` on `FasterXML/jackson-databind`, and `25.45%` on `anchore/syft`). Even when Syft is used only as a presence check (`syft_observed`), unmapped components vanish before OSV or Scorecard lookups execute.
-* **Why GUAC requires schema pinning:** Syft `v1.57.2` defaults to CycloneDX `1.7`, which GUAC `v1.1.0` rejects (`UNKNOWN` document processor). Pipelines targeting GUAC must pin `cyclonedx-json@1.5`, normalize mixed-case npm PURLs before CycloneDX joining (avoiding hash loss observed on `JSONStream@1.3.5` in PR #40's `guac.py`), and verify `dependencyType` explicitly rather than relying on alphabetical `dependencies[]` ordering.
+  * **Component-type mixing in raw missing-PURL counts:** Across the 16 repos, `1,045 of 7,021` Syft components (`14.88%`) lacked PURLs (`908` `file`, `2` `machine-learning-model`, `135` `library`). Separating non-package artifacts from `library` + `application` (`6,111` total) yields a `2.21%` package missing-PURL rate (`135 / 6,111`), concentrated in `anchore/syft` test fixtures (`101`). Even when Syft is used only as a presence check (`syft_observed`), unmapped library components vanish before OSV or Scorecard lookups execute.
+* **GUAC v1.1.0 compatibility & reconciliation:** Syft `v1.57.2` defaults to CycloneDX `1.7`, which local `GUAC v1.1.0` rejected (`UNKNOWN` document processor); pinning `cyclonedx-json@1.5` resolved this local ingestion constraint. Additionally, pipelines targeting GUAC must use ecosystem-aware PURL reconciliation (preserving case-sensitive `maven` `groupId`/`artifactId` like `HdrHistogram` and legacy/scoped `npm` like `JSONStream@1.3.5` and `@Scope/Pkg` while applying spec-compliant lowercasing to `golang`/`github`/`pypi`) and separate explicit edges from synthetic-root heuristic edges (`#56` / `guacsec/guac#3361`).
 
 ---
 
@@ -62,7 +62,7 @@ These design notes synthesize empirical observations from three sources complete
 
 Auditing `ossf/wg-bear` PR #40 (`6c9c962`) surfaced concrete failure modes that remain invisible on 3-project samples (`80` packages) but break multi-ecosystem studies (`>100` packages):
 
-1. **Per-entry OSV batch isolation:** Rejecting an entire 100-package `/v1/querybatch` response when *one* entry returns `next_page_token` or an error converts up to `99` valid packages into false `"unknown"` records. Each entry must be validated or paginated independently.
+1. **Per-entry OSV batch isolation & evidence retention:** Rejecting an entire 100-package `/v1/querybatch` response when *one* entry returns `next_page_token` or an error drops up to `99` valid siblings to `"unknown"` (`valid_osv_results()` in PR `#40` @ `6c9c962`). Distinct from `#71` / PR `#76` (which retry cached transient HTTP errors on resume), each OSV entry should be isolated independently and raw POST request/response bodies persisted so negative results remain retrospectively auditable.
 2. **Non-fatal malformed/empty graph handling:** `collect()` must catch `ValueError` from `normalize_graph()` on `status="ok", nodes=[]` responses so one broken upstream payload never aborts an entire multi-project run.
 3. **Explicit denominator accounting:** Exclude-counters in `threshold_sensitivity` should report `partial_graph_roots` alongside `unavailable_graph_roots` so researchers can verify `eligible + partial + unavailable + below_threshold == total_roots`.
 

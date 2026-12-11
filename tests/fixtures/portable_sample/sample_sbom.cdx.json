@@ -1,0 +1,15 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    {"type": "library", "name": "HdrHistogram", "version": "2.2.2", "purl": "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.2"},
+    {"type": "library", "name": "jackson-databind", "version": "3.4.0-SNAPSHOT", "purl": "pkg:maven/tools.jackson.core/jackson-databind@3.4.0-SNAPSHOT"},
+    {"type": "library", "name": "github.com/Abirdcfly/dupword", "version": "v0.1.8", "purl": "pkg:golang/github.com/Abirdcfly/dupword@v0.1.8"},
+    {"type": "library", "name": "CodSpeedHQ/action", "version": "v5.8.0", "purl": "pkg:github/CodSpeedHQ/action@v5.8.0"},
+    {"type": "library", "name": "JSONStream", "version": "1.3.5", "purl": "pkg:npm/JSONStream@1.3.5"},
+    {"type": "application", "name": "demo-cli", "version": "1.0.0", "purl": "pkg:golang/github.com/example/demo-cli@v1.0.0"},
+    {"type": "library", "name": "unmapped-pkg", "version": "0.1.0"},
+    {"type": "file", "name": "/go.mod"},
+    {"type": "machine-learning-model", "name": "sample-ml-fixture", "version": "1.0"}
+  ]
+}

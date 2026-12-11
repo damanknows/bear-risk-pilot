@@ -1,0 +1,1386 @@
+{
+  "empirical_corpus": {
+    "descendants_total": 1015,
+    "graph_denominators": {
+      "below_root_threshold": 1,
+      "eligible_roots": 8,
+      "malformed_graph_roots": 0,
+      "partial_or_fallback_roots": 7,
+      "total_roots": 16,
+      "unavailable_graph_roots": 0,
+      "zero_dep_roots": 2
+    },
+    "guac_empirical_summary": {
+      "certify_vuln_records": 1163,
+      "edge_justifications": {
+        "CDX BOM Dependency": 317,
+        "dependency data collected via deps.dev": 728,
+        "top-level package GUAC heuristic connecting to each file/package": 1091
+      },
+      "explicit_dependency_edges": 1045,
+      "explicit_edge_type_pairs": {
+        "golang->golang": 1,
+        "maven->maven": 61,
+        "pypi->pypi": 983
+      },
+      "go_stdlib_certify_vuln_records": 126,
+      "heuristic_edge_share_pct": 51.08,
+      "heuristic_edge_type_pairs": {
+        "guac->github": 129,
+        "guac->golang": 640,
+        "guac->guac": 135,
+        "guac->maven": 20,
+        "guac->pypi": 167
+      },
+      "heuristic_root_edges": 1091,
+      "is_dependency_edges_total": 2136,
+      "package_types": {
+        "github": 66,
+        "golang": 618,
+        "guac": 123,
+        "maven": 36,
+        "pypi": 168
+      }
+    },
+    "original_per_repo_count": 16,
+    "original_vs_validated_table": [
+      {
+        "difference": 0,
+        "measurement": "Successfully observed native deps.dev default graphs",
+        "note": "7 ok non-empty + 2 ok_empty (lodash, zod); validated separates ok_empty from ok.",
+        "original": 9,
+        "validated": 9
+      },
+      {
+        "difference": 0,
+        "measurement": "Partial or fallback dependency graphs (go.mod / prior version)",
+        "note": "4 ok_gomod_fallback (depth<=2 heuristic) + 3 ok_fallback_version; gated as FALLBACK_OR_PARTIAL.",
+        "original": 7,
+        "validated": 7
+      },
+      {
+        "difference": 0,
+        "measurement": "Unavailable dependency graphs (initial default-version pass -> recovered)",
+        "note": "7 of 16 initial default-version calls returned graph_unavailable (43.75%); all 7 recovered in data/raw/*.json.",
+        "original": 0,
+        "validated": 0
+      },
+      {
+        "difference": "1011 lack cached OSV POST pagination/status proof",
+        "measurement": "OSV observations across graph descendants (auditability status)",
+        "note": "Not established whether any of the 1,011 empty cached OSV results were paginated; zero false-negative claim is made.",
+        "original": 1015,
+        "validated": "4 confirmed positives; 1011 not retrospectively auditable"
+      },
+      {
+        "difference": "+99 retained in deterministic synthetic 100-batch",
+        "measurement": "OSV observations lost through batch failure (empirical / synthetic 100-batch)",
+        "note": "Verified from PR #40 code + synthetic fault injection; prevalence in real OSV traffic not claimed.",
+        "original": "not auditable (empirical); 99/99 lost (synthetic 100-batch)",
+        "validated": "not auditable (empirical); 0/99 lost (synthetic 100-batch)"
+      },
+      {
+        "difference": 0,
+        "measurement": "Scorecard observations (descendants)",
+        "note": "850/1,015 descendants scored via deps.dev GetProject; 23/612 cached projects had lowercase key vs repository.name casing.",
+        "original": 850,
+        "validated": 850
+      },
+      {
+        "difference": 0,
+        "measurement": "Unknown Scorecard observations (descendants)",
+        "note": "165 unknown (53 unmapped repo + 112 mapped repos lacking Scorecard in deps.dev).",
+        "original": 165,
+        "validated": 165
+      },
+      {
+        "difference": 0,
+        "measurement": "Successfully reconciled SBOM components (16 Syft CDX 1.7 scans)",
+        "note": "Stratified to library+application denominator (6111 components, 97.79% PURL coverage).",
+        "original": 5976,
+        "validated": 5976
+      },
+      {
+        "difference": -910,
+        "measurement": "PURL-less SBOM components (overall vs library+application)",
+        "note": "908 file artifacts + 2 machine-learning-model fixtures separated; 135 library components lack PURLs.",
+        "original": 1045,
+        "validated": 135
+      },
+      {
+        "difference": -1091,
+        "measurement": "GUAC v1.1.0 IsDependency edges (total vs explicit excluding synthetic-root heuristic)",
+        "note": "1,091 synthetic-root heuristic edges separated from 1,045 explicit edges (728 deps.dev + 317 CDX BOM Dependency).",
+        "original": 2136,
+        "validated": 1045
+      }
+    ],
+    "purl_casing_stratification": {
+      "all_16_sboms": {
+        "by_ecosystem_occurrences": {
+          "cocoapods": 46,
+          "cpan": 1,
+          "ebuild": 4,
+          "generic": 6,
+          "github": 14,
+          "golang": 100,
+          "hackage": 25,
+          "luarocks": 1,
+          "maven": 26,
+          "npm": 6,
+          "nuget": 439,
+          "pypi": 1
+        },
+        "by_ecosystem_unique": {
+          "cocoapods": 23,
+          "cpan": 1,
+          "ebuild": 2,
+          "generic": 6,
+          "github": 6,
+          "golang": 68,
+          "hackage": 12,
+          "luarocks": 1,
+          "maven": 24,
+          "npm": 6,
+          "nuget": 70,
+          "pypi": 1
+        },
+        "examples": [
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "github",
+            "guac_name": "jackson",
+            "guac_namespace": "fasterxml",
+            "guac_normalized_purl": "pkg:github/fasterxml/jackson@9a0df2fd929fe99d3d8229a9dd6b5da654f6a7c5",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:github/FasterXML/jackson@9a0df2fd929fe99d3d8229a9dd6b5da654f6a7c5",
+            "sbom": "FasterXML__jackson-databind.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": "jackson-databind",
+            "guac_namespace": "tools.jackson.core",
+            "guac_normalized_purl": "pkg:maven/tools.jackson.core/jackson-databind@3.4.0-SNAPSHOT",
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/tools.jackson.core/jackson-databind@3.4.0-SNAPSHOT",
+            "sbom": "FasterXML__jackson-databind.cdx.json"
+          },
+          {
+            "classification": "case_sensitive_identity_risk",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:npm/c0n-fab_u.laTION@7.7.7",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:npm/deno.land%2Fstd@0.140.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/io.jenkins.plugins/example-jenkins-plugin@1.0-SNAPSHOT",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:npm/ghostty-web@github%3Arcarmo%2Fghostty-web%236c1c75b",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "toml",
+            "guac_namespace": "github.com/burntsushi",
+            "guac_normalized_purl": "pkg:golang/github.com/burntsushi/toml@v1.6.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/BurntSushi/toml@v1.6.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "cyclonedx-go",
+            "guac_namespace": "github.com/cyclonedx",
+            "guac_normalized_purl": "pkg:golang/github.com/cyclonedx/cyclonedx-go@v0.12.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/CycloneDX/cyclonedx-go@v0.12.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "cyclonedx-go",
+            "guac_namespace": "github.com/cyclonedx",
+            "guac_normalized_purl": "pkg:golang/github.com/cyclonedx/cyclonedx-go@v0.6.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/CycloneDX/cyclonedx-go@v0.6.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/DataDog/zstd@v1.5.5",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "gcp",
+            "guac_namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/detectors",
+            "guac_normalized_purl": "pkg:golang/github.com/googlecloudplatform/opentelemetry-operations-go/detectors/gcp@v1.34.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp@v1.34.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "metric",
+            "guac_namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/exporter",
+            "guac_normalized_purl": "pkg:golang/github.com/googlecloudplatform/opentelemetry-operations-go/exporter/metric@v0.57.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric@v0.57.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "resourcemapping",
+            "guac_namespace": "github.com/googlecloudplatform/opentelemetry-operations-go/internal",
+            "guac_normalized_purl": "pkg:golang/github.com/googlecloudplatform/opentelemetry-operations-go/internal/resourcemapping@v0.57.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping@v0.57.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "goutils",
+            "guac_namespace": "github.com/masterminds",
+            "guac_normalized_purl": "pkg:golang/github.com/masterminds/goutils@v1.1.1",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Masterminds/goutils@v1.1.1",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "v3",
+            "guac_namespace": "github.com/masterminds/semver",
+            "guac_normalized_purl": "pkg:golang/github.com/masterminds/semver/v3@v3.5.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Masterminds/semver/v3@v3.5.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "v3",
+            "guac_namespace": "github.com/masterminds/sprig",
+            "guac_normalized_purl": "pkg:golang/github.com/masterminds/sprig/v3@v3.3.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Masterminds/sprig/v3@v3.3.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "go-winio",
+            "guac_namespace": "github.com/microsoft",
+            "guac_normalized_purl": "pkg:golang/github.com/microsoft/go-winio@v0.6.3-0.20260930231756-f19d9717deb0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Microsoft/go-winio@v0.6.3-0.20260930231756-f19d9717deb0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Microsoft/hcsshim@v0.15.0-rc.4",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/OneOfOne/xxhash@v1.2.8",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "go-crypto",
+            "guac_namespace": "github.com/protonmail",
+            "guac_normalized_purl": "pkg:golang/github.com/protonmail/go-crypto@v1.5.2",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/ProtonMail/go-crypto@v1.5.2",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/STARRY-S/zip@v0.2.3",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/VividCortex/ewma@v1.2.0",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "golang",
+            "guac_name": "cli",
+            "guac_namespace": "github.com/docker",
+            "guac_normalized_purl": "pkg:golang/github.com/docker/cli@v29.9.3+incompatible",
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:golang/github.com/docker/cli@v29.9.3%2Bincompatible",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "pypi",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:pypi/local-version@1.2.3%2Bgcr.2",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/spring-boot@0.0.1-SNAPSHOT",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:npm/tracestrings@github%3Aoven-sh%2Fbun.report%23912ca63",
+            "sbom": "anchore__syft.cdx.json"
+          },
+          {
+            "classification": "case_sensitive_identity_risk",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.2",
+            "sbom": "apache__logging-log4j2.cdx.json"
+          },
+          {
+            "classification": "case_sensitive_identity_risk",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:maven/biz.aQute.bnd/biz.aQute.bnd.annotation@7.4.0",
+            "sbom": "apache__logging-log4j2.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/org.apache.logging.log4j/log4j-bom@2.27.0-SNAPSHOT",
+            "sbom": "apache__logging-log4j2.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:npm/zod@4.0.0-beta.20250420T053007",
+            "sbom": "colinhacks__zod.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "npm",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:npm/zod443@https%3A%2F%2Fregistry.npmjs.org%2Fzod%2F-%2Fzod-4.4.3.tgz",
+            "sbom": "colinhacks__zod.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava@999.0.0-HEAD-android-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-bom@999.0.0-HEAD-android-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-bom@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-gwt@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-parent@999.0.0-HEAD-android-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-parent@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": "guava-testlib",
+            "guac_namespace": "com.google.guava",
+            "guac_normalized_purl": "pkg:maven/com.google.guava/guava-testlib@999.0.0-HEAD-android-SNAPSHOT",
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-testlib@999.0.0-HEAD-android-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": "guava-testlib",
+            "guac_namespace": "com.google.guava",
+            "guac_normalized_purl": "pkg:maven/com.google.guava/guava-testlib@999.0.0-HEAD-jre-SNAPSHOT",
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-testlib@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-tests@999.0.0-HEAD-android-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.google.guava/guava-tests@999.0.0-HEAD-jre-SNAPSHOT",
+            "sbom": "google__guava.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/app@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/org.example/maven-junit-platform-configuration-processor@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/maven-starter@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/maven-surefire-compatibility@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/spring-boot-executable-jar@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/tests@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": null,
+            "guac_namespace": null,
+            "guac_normalized_purl": null,
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/com.example/vintage@1.0-SNAPSHOT",
+            "sbom": "junit-team__junit5.cdx.json"
+          }
+        ],
+        "ns_or_name_mixed_by_ecosystem": {
+          "cocoapods": 46,
+          "cpan": 1,
+          "github": 4,
+          "golang": 93,
+          "hackage": 25,
+          "luarocks": 1,
+          "maven": 2,
+          "npm": 1,
+          "nuget": 439
+        },
+        "total_mixed_case_occurrences": 669,
+        "version_only_mixed_by_ecosystem": {
+          "ebuild": 4,
+          "generic": 6,
+          "github": 10,
+          "golang": 7,
+          "maven": 24,
+          "npm": 5,
+          "pypi": 1
+        }
+      },
+      "three_guac_ingested_sboms": {
+        "by_ecosystem_occurrences": {
+          "github": 5,
+          "golang": 57,
+          "maven": 1
+        },
+        "by_ecosystem_unique": {
+          "github": 4,
+          "golang": 53,
+          "maven": 1
+        },
+        "examples": [
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "github",
+            "guac_name": "jackson",
+            "guac_namespace": "fasterxml",
+            "guac_normalized_purl": "pkg:github/fasterxml/jackson@9a0df2fd929fe99d3d8229a9dd6b5da654f6a7c5",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:github/FasterXML/jackson@9a0df2fd929fe99d3d8229a9dd6b5da654f6a7c5",
+            "sbom": "FasterXML__jackson-databind.cdx.json"
+          },
+          {
+            "classification": "version_only_mixed_case",
+            "ecosystem": "maven",
+            "guac_name": "jackson-databind",
+            "guac_namespace": "tools.jackson.core",
+            "guac_normalized_purl": "pkg:maven/tools.jackson.core/jackson-databind@3.4.0-SNAPSHOT",
+            "ns_or_name_mixed_case": false,
+            "original_purl": "pkg:maven/tools.jackson.core/jackson-databind@3.4.0-SNAPSHOT",
+            "sbom": "FasterXML__jackson-databind.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "github",
+            "guac_name": "action",
+            "guac_namespace": "codspeedhq",
+            "guac_normalized_purl": "pkg:github/codspeedhq/action@v5.8.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:github/CodSpeedHQ/action@v5.8.0",
+            "sbom": "fastapi__fastapi.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "github",
+            "guac_name": "qodana-action",
+            "guac_namespace": "jetbrains",
+            "guac_normalized_purl": "pkg:github/jetbrains/qodana-action@v2023.2",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:github/JetBrains/qodana-action@v2023.2",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "dupword",
+            "guac_namespace": "github.com/abirdcfly",
+            "guac_normalized_purl": "pkg:golang/github.com/abirdcfly/dupword@v0.1.8",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Abirdcfly/dupword@v0.1.8",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "iota-mixing",
+            "guac_namespace": "github.com/adminbenni",
+            "guac_normalized_purl": "pkg:golang/github.com/adminbenni/iota-mixing@v1.0.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/AdminBenni/iota-mixing@v1.0.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "pointer",
+            "guac_namespace": "github.com/aleksi",
+            "guac_normalized_purl": "pkg:golang/github.com/aleksi/pointer@v1.2.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/AlekSi/pointer@v1.2.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "noinlineerr",
+            "guac_namespace": "github.com/alwxsin",
+            "guac_normalized_purl": "pkg:golang/github.com/alwxsin/noinlineerr@v1.0.6",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/AlwxSin/noinlineerr@v1.0.6",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "errname",
+            "guac_namespace": "github.com/antonboom",
+            "guac_normalized_purl": "pkg:golang/github.com/antonboom/errname@v1.1.2",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Antonboom/errname@v1.1.2",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "nilnil",
+            "guac_namespace": "github.com/antonboom",
+            "guac_normalized_purl": "pkg:golang/github.com/antonboom/nilnil@v1.1.2",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Antonboom/nilnil@v1.1.2",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "testifylint",
+            "guac_namespace": "github.com/antonboom",
+            "guac_normalized_purl": "pkg:golang/github.com/antonboom/testifylint@v1.6.4",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Antonboom/testifylint@v1.6.4",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "azure-sdk-for-go",
+            "guac_namespace": "github.com/azure",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go@v68.0.0+incompatible",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go@v68.0.0%2Bincompatible",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "azcore",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/azcore@v1.23.3",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/azcore@v1.23.3",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "azidentity",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/azidentity@v1.15.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/azidentity@v1.15.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "internal",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/internal@v1.13.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/internal@v1.13.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "azkeys",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk/security/keyvault",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/security/keyvault/azkeys@v1.5.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azkeys@v1.5.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "internal",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk/security/keyvault",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/security/keyvault/internal@v1.2.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal@v1.2.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "azblob",
+            "guac_namespace": "github.com/azure/azure-sdk-for-go/sdk/storage",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/azure-sdk-for-go/sdk/storage/azblob@v1.8.0",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/azure-sdk-for-go/sdk/storage/azblob@v1.8.0",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "go-ansiterm",
+            "guac_namespace": "github.com/azure",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-ansiterm@v0.0.0-20250102033503-faa5f7b0171c",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-ansiterm@v0.0.0-20250102033503-faa5f7b0171c",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "go-autorest",
+            "guac_namespace": "github.com/azure",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest@v14.2.0+incompatible",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest@v14.2.0%2Bincompatible",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "autorest",
+            "guac_namespace": "github.com/azure/go-autorest",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest/autorest@v0.11.30",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest/autorest@v0.11.30",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "adal",
+            "guac_namespace": "github.com/azure/go-autorest/autorest",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest/autorest/adal@v0.9.24",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest/autorest/adal@v0.9.24",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "auth",
+            "guac_namespace": "github.com/azure/go-autorest/autorest/azure",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest/autorest/azure/auth@v0.5.13",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest/autorest/azure/auth@v0.5.13",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "cli",
+            "guac_namespace": "github.com/azure/go-autorest/autorest/azure",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest/autorest/azure/cli@v0.4.7",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest/autorest/azure/cli@v0.4.7",
+            "sbom": "ossf__scorecard.cdx.json"
+          },
+          {
+            "classification": "spec_normalized_lowercase",
+            "ecosystem": "golang",
+            "guac_name": "date",
+            "guac_namespace": "github.com/azure/go-autorest/autorest",
+            "guac_normalized_purl": "pkg:golang/github.com/azure/go-autorest/autorest/date@v0.3.1",
+            "ns_or_name_mixed_case": true,
+            "original_purl": "pkg:golang/github.com/Azure/go-autorest/autorest/date@v0.3.1",
+            "sbom": "ossf__scorecard.cdx.json"
+          }
+        ],
+        "ns_or_name_mixed_by_ecosystem": {
+          "github": 3,
+          "golang": 52
+        },
+        "total_mixed_case_occurrences": 63,
+        "version_only_mixed_by_ecosystem": {
+          "github": 2,
+          "golang": 5,
+          "maven": 1
+        }
+      }
+    },
+    "repos_count": 16,
+    "sbom_stratification": {
+      "by_component_type": {
+        "application": 243,
+        "file": 908,
+        "library": 5868,
+        "machine-learning-model": 2
+      },
+      "missing_purl_by_component_type": {
+        "file": 908,
+        "library": 135,
+        "machine-learning-model": 2
+      },
+      "missing_purl_total": 1045,
+      "package_components_library_plus_application": 6111,
+      "package_missing_purl": 135,
+      "package_missing_purl_pct": 2.21,
+      "package_with_purl": 5976,
+      "total_components": 7021
+    },
+    "scorecard_cache_summary": {
+      "cached_projects": 612,
+      "casing_mismatches_in_depsdev_cache": 23,
+      "projects_404": 1,
+      "projects_without_scorecard": 80
+    },
+    "validated_per_repo": [
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_gomod_fallback",
+        "descendants": 228,
+        "ecosystem": "go",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_gomod_fallback",
+        "low_lt5_count": 82,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 1.8,
+        "model_c_depth_decayed": 4.8,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 4.34,
+        "model_d_upper_bound": 6.51,
+        "osv_desc_count": 1,
+        "repo": "ossf/scorecard",
+        "root_scorecard": 9.7,
+        "scored_count": 183,
+        "unknown_count": 45,
+        "unknown_pct": 19.74
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_gomod_fallback",
+        "descendants": 291,
+        "ecosystem": "go",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_gomod_fallback",
+        "low_lt5_count": 92,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 1.8,
+        "model_c_depth_decayed": 5.86,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 5.05,
+        "model_d_upper_bound": 6.44,
+        "osv_desc_count": 0,
+        "repo": "sigstore/cosign",
+        "root_scorecard": 8.1,
+        "scored_count": 257,
+        "unknown_count": 34,
+        "unknown_pct": 11.68
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_gomod_fallback",
+        "descendants": 338,
+        "ecosystem": "go",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_gomod_fallback",
+        "low_lt5_count": 139,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 1.8,
+        "model_c_depth_decayed": 3.63,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 4.26,
+        "model_d_upper_bound": 5.95,
+        "osv_desc_count": 1,
+        "repo": "anchore/syft",
+        "root_scorecard": 8,
+        "scored_count": 288,
+        "unknown_count": 50,
+        "unknown_pct": 14.79
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_gomod_fallback",
+        "descendants": 24,
+        "ecosystem": "go",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_gomod_fallback",
+        "low_lt5_count": 9,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 2,
+        "model_c_depth_decayed": 5.08,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 3.95,
+        "model_d_upper_bound": 6.17,
+        "osv_desc_count": 0,
+        "repo": "prometheus/client_golang",
+        "root_scorecard": 7.2,
+        "scored_count": 18,
+        "unknown_count": 6,
+        "unknown_pct": 25.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 4,
+        "ecosystem": "pypi",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": 6.3,
+        "model_c_depth_decayed": 7.8,
+        "model_d_confidence": "LOW_CONFIDENCE",
+        "model_d_lower_bound": 5.85,
+        "model_d_upper_bound": 8.35,
+        "osv_desc_count": 0,
+        "repo": "psf/requests",
+        "root_scorecard": 8.2,
+        "scored_count": 3,
+        "unknown_count": 1,
+        "unknown_pct": 25.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_fallback_version",
+        "descendants": 5,
+        "ecosystem": "pypi",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_fallback_version",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 5.6,
+        "model_c_depth_decayed": 5.87,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 7.37,
+        "model_d_upper_bound": 7.37,
+        "osv_desc_count": 1,
+        "repo": "fastapi/fastapi",
+        "root_scorecard": 7.1,
+        "scored_count": 5,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 6,
+        "ecosystem": "pypi",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": 5.4,
+        "model_c_depth_decayed": 6.06,
+        "model_d_confidence": "PARTIAL",
+        "model_d_lower_bound": 5.05,
+        "model_d_upper_bound": 6.72,
+        "osv_desc_count": 0,
+        "repo": "pallets/flask",
+        "root_scorecard": 7.1,
+        "scored_count": 5,
+        "unknown_count": 1,
+        "unknown_pct": 16.67
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 2,
+        "ecosystem": "pypi",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": 5.1,
+        "model_c_depth_decayed": 5.37,
+        "model_d_confidence": "FULL",
+        "model_d_lower_bound": 5.37,
+        "model_d_upper_bound": 5.37,
+        "osv_desc_count": 0,
+        "repo": "pyca/cryptography",
+        "root_scorecard": 8.3,
+        "scored_count": 2,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 67,
+        "ecosystem": "npm",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 23,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 2,
+        "model_c_depth_decayed": 5.16,
+        "model_d_confidence": "LOW_CONFIDENCE",
+        "model_d_lower_bound": 4.83,
+        "model_d_upper_bound": 5.47,
+        "osv_desc_count": 0,
+        "repo": "expressjs/express",
+        "root_scorecard": 8.5,
+        "scored_count": 53,
+        "unknown_count": 14,
+        "unknown_pct": 20.9
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok_fallback_version",
+        "descendants": 25,
+        "ecosystem": "npm",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_fallback_version",
+        "low_lt5_count": 13,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 2,
+        "model_c_depth_decayed": 3.95,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 3.38,
+        "model_d_upper_bound": 4.81,
+        "osv_desc_count": 0,
+        "repo": "axios/axios",
+        "root_scorecard": 7.7,
+        "scored_count": 16,
+        "unknown_count": 9,
+        "unknown_pct": 36.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 0,
+        "ecosystem": "npm",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok_empty",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": null,
+        "model_c_depth_decayed": null,
+        "model_d_confidence": "NO_DEPS",
+        "model_d_lower_bound": null,
+        "model_d_upper_bound": null,
+        "osv_desc_count": 0,
+        "repo": "lodash/lodash",
+        "root_scorecard": 7.5,
+        "scored_count": 0,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": true,
+        "deps_status": "ok",
+        "descendants": 0,
+        "ecosystem": "npm",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_empty",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": null,
+        "model_c_depth_decayed": null,
+        "model_d_confidence": "NO_DEPS",
+        "model_d_lower_bound": null,
+        "model_d_upper_bound": null,
+        "osv_desc_count": 0,
+        "repo": "colinhacks/zod",
+        "root_scorecard": 5.1,
+        "scored_count": 0,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 2,
+        "ecosystem": "maven",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": 6.4,
+        "model_c_depth_decayed": 6.8,
+        "model_d_confidence": "FULL",
+        "model_d_lower_bound": 6.8,
+        "model_d_upper_bound": 6.8,
+        "osv_desc_count": 0,
+        "repo": "FasterXML/jackson-databind",
+        "root_scorecard": 7.8,
+        "scored_count": 2,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 5,
+        "ecosystem": "maven",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 1,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 4.7,
+        "model_c_depth_decayed": 6.84,
+        "model_d_confidence": "FULL",
+        "model_d_lower_bound": 6.84,
+        "model_d_upper_bound": 6.84,
+        "osv_desc_count": 0,
+        "repo": "google/guava",
+        "root_scorecard": 8.4,
+        "scored_count": 5,
+        "unknown_count": 0,
+        "unknown_pct": 0.0
+      },
+      {
+        "below_root_threshold": false,
+        "deps_status": "ok",
+        "descendants": 14,
+        "ecosystem": "maven",
+        "eligible_for_threshold": true,
+        "graph_evidence_status": "ok",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": true,
+        "model_b_worst_link": 5,
+        "model_c_depth_decayed": 5.53,
+        "model_d_confidence": "LOW_CONFIDENCE",
+        "model_d_lower_bound": 5.57,
+        "model_d_upper_bound": 7.65,
+        "osv_desc_count": 1,
+        "repo": "apache/logging-log4j2",
+        "root_scorecard": 9,
+        "scored_count": 10,
+        "unknown_count": 4,
+        "unknown_pct": 28.57
+      },
+      {
+        "below_root_threshold": true,
+        "deps_status": "ok_fallback_version",
+        "descendants": 4,
+        "ecosystem": "maven",
+        "eligible_for_threshold": false,
+        "graph_evidence_status": "ok_fallback_version",
+        "low_lt5_count": 0,
+        "model_a_binary_flag": false,
+        "model_b_worst_link": 5.6,
+        "model_c_depth_decayed": 6.77,
+        "model_d_confidence": "FALLBACK_OR_PARTIAL",
+        "model_d_lower_bound": 5.08,
+        "model_d_upper_bound": 7.58,
+        "osv_desc_count": 0,
+        "repo": "junit-team/junit5",
+        "root_scorecard": null,
+        "scored_count": 3,
+        "unknown_count": 1,
+        "unknown_pct": 25.0
+      }
+    ]
+  },
+  "synthetic_fault_injection": {
+    "graph_matrix": {
+      "malformed_bad_edge": "malformed",
+      "missing_not_found": "unavailable",
+      "ok_empty_nodes": "malformed",
+      "ok_non_empty": "ok",
+      "ok_zero_deps": "ok_empty",
+      "partial_with_unreachable": "partial"
+    },
+    "note": "Deterministic synthetic fault-injection experiments; NOT real upstream traffic prevalence.",
+    "osv_8_case_matrix": {
+      "all_success": {
+        "batch_status": "ok",
+        "item_statuses": {
+          "ok": 2
+        },
+        "usable_ok_items": 2
+      },
+      "empty_body": {
+        "batch_status": "malformed",
+        "item_statuses": {},
+        "usable_ok_items": 0
+      },
+      "fewer_results": {
+        "batch_status": "cardinality_mismatch",
+        "item_statuses": {},
+        "usable_ok_items": 0
+      },
+      "malformed_json": {
+        "batch_status": "malformed",
+        "item_statuses": {},
+        "usable_ok_items": 0
+      },
+      "mixed_100_batch": {
+        "batch_status": "ok",
+        "item_statuses": {
+          "error": 1,
+          "ok": 98,
+          "paginated": 1
+        },
+        "usable_ok_items": 98
+      },
+      "more_results": {
+        "batch_status": "cardinality_mismatch",
+        "item_statuses": {},
+        "usable_ok_items": 0
+      },
+      "one_item_error": {
+        "batch_status": "ok",
+        "item_statuses": {
+          "error": 1,
+          "ok": 1
+        },
+        "usable_ok_items": 1
+      },
+      "one_paginated": {
+        "batch_status": "ok",
+        "item_statuses": {
+          "ok": 1,
+          "paginated": 1
+        },
+        "usable_ok_items": 1
+      }
+    },
+    "purl_reconciliation_repro": {
+      "joined_summary": {
+        "hashes_preserved": 2,
+        "syft_matched": 2,
+        "total_packages": 2
+      },
+      "maven_spec_preserved": "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.2",
+      "npm_spec_preserved": "pkg:npm/JSONStream@1.3.5"
+    },
+    "scorecard_matrix": {
+      "checks_null": "ok_checks_null",
+      "empty_checks": "empty",
+      "http_404": "not_found",
+      "http_429": "rate_limited",
+      "http_503": "error",
+      "malformed_check_item": "ok_partial_checks",
+      "missing_checks": "ok_minimal_no_checks",
+      "unmapped_repo": "unmapped_repo"
+    }
+  }
+}

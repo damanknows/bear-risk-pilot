@@ -1,0 +1,78 @@
+{
+  "ok_non_empty": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:npm/express@5.3.0",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "NPM", "name": "express", "version": "5.3.0"}},
+        {"relation": "DIRECT", "versionKey": {"system": "NPM", "name": "accepts", "version": "2.0.0"}}
+      ],
+      "edges": [{"fromNode": 0, "toNode": 1}]
+    }
+  },
+  "ok_zero_deps": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:npm/lodash@4.18.1",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "NPM", "name": "lodash", "version": "4.18.1"}}
+      ],
+      "edges": []
+    }
+  },
+  "ok_empty_nodes": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:pypi/fastapi@0.165.2",
+    "payload": {"nodes": [], "edges": []}
+  },
+  "missing_not_found": {
+    "upstream_status": "not_found",
+    "expected_root_purl": "pkg:pypi/fastapi@0.165.2",
+    "payload": null
+  },
+  "partial_unreachable": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:pypi/sample@1.0.0",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "PYPI", "name": "sample", "version": "1.0.0"}},
+        {"relation": "DIRECT", "versionKey": {"system": "PYPI", "name": "direct-pkg", "version": "1.0.0"}},
+        {"relation": "INDIRECT", "versionKey": {"system": "PYPI", "name": "orphan-pkg", "version": "2.0.0"}}
+      ],
+      "edges": [{"fromNode": 0, "toNode": 1}]
+    }
+  },
+  "partial_node_error": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:pypi/sample@1.0.0",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "PYPI", "name": "sample", "version": "1.0.0"}},
+        {"relation": "DIRECT", "versionKey": {"system": "PYPI", "name": "dep", "version": "1.0.0"}, "errors": ["could not resolve"]}
+      ],
+      "edges": [{"fromNode": 0, "toNode": 1}],
+      "error": "incomplete resolution"
+    }
+  },
+  "malformed_bad_edge": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:npm/sample@1.0.0",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "NPM", "name": "sample", "version": "1.0.0"}}
+      ],
+      "edges": [{"fromNode": 0, "toNode": 99}]
+    }
+  },
+  "malformed_duplicate_nodes": {
+    "upstream_status": "ok",
+    "expected_root_purl": "pkg:npm/sample@1.0.0",
+    "payload": {
+      "nodes": [
+        {"relation": "SELF", "versionKey": {"system": "NPM", "name": "sample", "version": "1.0.0"}},
+        {"relation": "DIRECT", "versionKey": {"system": "NPM", "name": "sample", "version": "1.0.0"}}
+      ],
+      "edges": [{"fromNode": 0, "toNode": 1}]
+    }
+  }
+}

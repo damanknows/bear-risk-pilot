@@ -1,0 +1,31 @@
+{
+  "dataset_packages": {
+    "pkg:npm/jsonstream@1.3.5": {
+      "key": {"system": "NPM", "name": "JSONStream", "version": "1.3.5"},
+      "syft_observed": true
+    },
+    "pkg:npm/%40scope/pkg@2.0.0": {
+      "key": {"system": "NPM", "name": "@Scope/Pkg", "version": "2.0.0"},
+      "syft_observed": true
+    },
+    "pkg:pypi/typing-extensions@4.12.2": {
+      "key": {"system": "PYPI", "name": "typing_extensions", "version": "4.12.2"},
+      "syft_observed": true
+    }
+  },
+  "syft_sbom": {
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.5",
+    "components": [
+      {"type": "file", "name": "/package-lock.json", "hashes": [{"alg": "SHA-256", "content": "111"}]},
+      {"type": "library", "name": "JSONStream", "version": "1.3.5", "purl": "pkg:npm/JSONStream@1.3.5", "hashes": [{"alg": "SHA-256", "content": "aaa"}]},
+      {"type": "library", "name": "@Scope/Pkg", "version": "2.0.0", "purl": "pkg:npm/@Scope/Pkg@2.0.0", "hashes": [{"alg": "SHA-256", "content": "bbb"}]},
+      {"type": "library", "name": "typing_extensions", "version": "4.12.2", "purl": "pkg:pypi/typing-extensions@4.12.2", "hashes": [{"alg": "SHA-256", "content": "ccc"}]},
+      {"type": "library", "name": "unmapped-action", "version": "v1"}
+    ]
+  },
+  "edges": [
+    {"from": "pkg:npm/express@5.3.0", "to": "pkg:npm/jsonstream@1.3.5", "depth": 1},
+    {"from": "pkg:npm/jsonstream@1.3.5", "to": "pkg:npm/%40scope/pkg@2.0.0", "depth": 2}
+  ]
+}

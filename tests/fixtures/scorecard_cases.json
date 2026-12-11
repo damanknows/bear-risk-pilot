@@ -1,0 +1,21 @@
+{
+  "missing_checks": {"http_status": 200, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": {"score": 7.0}},
+  "checks_null": {"http_status": 200, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": {"score": 7.0, "checks": null}},
+  "empty_checks": {"http_status": 200, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": {"score": 7.0, "checks": []}},
+  "malformed_check_item": {
+    "http_status": 200,
+    "repo_mapped": true,
+    "expected_repo": "github.com/org/repo",
+    "data": {"score": 7.0, "checks": [{"name": "Code-Review", "score": 8}, {"name": "Bad", "score": "oops"}, {"name": "OutOfRange", "score": 99}]}
+  },
+  "http_404": {"http_status": 404, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": null},
+  "http_429": {"http_status": 429, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": null},
+  "http_503": {"http_status": 503, "repo_mapped": true, "expected_repo": "github.com/org/repo", "data": null},
+  "unmapped_repo": {"http_status": 200, "repo_mapped": false, "expected_repo": null, "data": {"score": 7.0}},
+  "repo_mismatch": {
+    "http_status": 200,
+    "repo_mapped": true,
+    "expected_repo": "github.com/org/expected",
+    "data": {"score": 7.0, "repo": {"name": "github.com/other/repo"}}
+  }
+}

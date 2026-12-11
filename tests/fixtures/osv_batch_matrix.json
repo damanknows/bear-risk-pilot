@@ -1,0 +1,46 @@
+{
+  "all_success": {
+    "http_status": 200,
+    "expected_count": 2,
+    "body": {"results": [{"vulns": [{"id": "GHSA-1"}]}, {}]}
+  },
+  "one_item_error": {
+    "http_status": 200,
+    "expected_count": 2,
+    "body": {"results": [{"vulns": [{"id": "GHSA-1"}]}, {"error": "invalid purl"}]}
+  },
+  "one_paginated": {
+    "http_status": 200,
+    "expected_count": 2,
+    "body": {"results": [{"vulns": []}, {"vulns": [{"id": "CVE-2025-1"}], "next_page_token": "tok-2"}]}
+  },
+  "fewer_results": {
+    "http_status": 200,
+    "expected_count": 2,
+    "body": {"results": [{}]}
+  },
+  "more_results": {
+    "http_status": 200,
+    "expected_count": 2,
+    "body": {"results": [{}, {}, {}]}
+  },
+  "malformed_json": {
+    "http_status": 200,
+    "expected_count": 2,
+    "raw_text": "{not-valid-json"
+  },
+  "empty_body": {
+    "http_status": 200,
+    "expected_count": 2,
+    "raw_text": ""
+  },
+  "mixed_100_batch": {
+    "http_status": 200,
+    "expected_count": 100,
+    "ok_prefix_count": 98,
+    "tail_entries": [
+      {"vulns": [{"id": "GHSA-X"}], "next_page_token": "page-2"},
+      {"error": "rate limit on entry"}
+    ]
+  }
+}
